@@ -2,8 +2,6 @@
 
 
 ## SteamNative
-* [[CallbackIdentifiers|SteamNative.CallbackIdentifiers]]
-* [[Defines|SteamNative.Defines]]
 * [[CallbackHandle|SteamNative.CallbackHandle]]
 
 ## Facepunch.Steamworks
