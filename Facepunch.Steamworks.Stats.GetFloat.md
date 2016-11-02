@@ -1,0 +1,5 @@
+# GetFloat
+##= **Single** [[GetFloat|Facepunch.Steamworks.Stats.GetFloat]]( **string** name )
+```
+No documentation available
+```

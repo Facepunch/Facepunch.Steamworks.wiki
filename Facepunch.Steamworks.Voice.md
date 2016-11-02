@@ -1,7 +1,7 @@
 # Voice
 
 ### Methods
-* **bool** [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( **Byte[]** input, **MemoryStream** output, **uint** samepleRate )
+* **bool** [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( **byte[]** input, **MemoryStream** output, **uint** samepleRate )
 * **bool** [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( **IntPtr** input, **int** inputoffset, **int** inputsize, **MemoryStream** output, **uint** samepleRate )
 * **void** [[Dispose|Facepunch.Steamworks.Voice.Dispose]](  )
 

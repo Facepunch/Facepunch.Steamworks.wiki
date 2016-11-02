@@ -4,7 +4,7 @@
 * **Color** [[GetPixel|Facepunch.Steamworks.Image.GetPixel]]( **int** x, **int** y )
 
 ### Properties
-* **Byte[]** [[Data|Facepunch.Steamworks.Image.Data]]
+* **byte[]** [[Data|Facepunch.Steamworks.Image.Data]]
 
 * **int** [[Height|Facepunch.Steamworks.Image.Height]]
 

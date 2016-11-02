@@ -1,0 +1,5 @@
+# EndSession
+##= **void** [[EndSession|Facepunch.Steamworks.ServerAuth.EndSession]]( **ulong** steamid )
+```
+No documentation available
+```
