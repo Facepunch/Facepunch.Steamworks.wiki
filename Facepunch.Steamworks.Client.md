@@ -1,43 +1,43 @@
 # Client
 
 ### Methods
-* void [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
-* void [[Update|Facepunch.Steamworks.Client.Update]](  )
+* **void** [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
+* **void** [[Update|Facepunch.Steamworks.Client.Update]](  )
 
 ### Properties
-* App [[App|Facepunch.Steamworks.Client.App]]
+* **App** [[App|Facepunch.Steamworks.Client.App]]
 
-* uint [[AppId|Facepunch.Steamworks.Client.AppId]]
+* **uint** [[AppId|Facepunch.Steamworks.Client.AppId]]
 
-* Auth [[Auth|Facepunch.Steamworks.Client.Auth]]
+* **Auth** [[Auth|Facepunch.Steamworks.Client.Auth]]
 
-* string [[BetaName|Facepunch.Steamworks.Client.BetaName]]
+* **string** [[BetaName|Facepunch.Steamworks.Client.BetaName]]
 
-* Friends [[Friends|Facepunch.Steamworks.Client.Friends]]
+* **Friends** [[Friends|Facepunch.Steamworks.Client.Friends]]
 
-* Inventory [[Inventory|Facepunch.Steamworks.Client.Inventory]]
+* **Inventory** [[Inventory|Facepunch.Steamworks.Client.Inventory]]
 
-* bool [[IsValid|Facepunch.Steamworks.Client.IsValid]]
+* **bool** [[IsValid|Facepunch.Steamworks.Client.IsValid]]
 
-* Networking [[Networking|Facepunch.Steamworks.Client.Networking]]
+* **Networking** [[Networking|Facepunch.Steamworks.Client.Networking]]
 
-* Overlay [[Overlay|Facepunch.Steamworks.Client.Overlay]]
+* **Overlay** [[Overlay|Facepunch.Steamworks.Client.Overlay]]
 
-* Screenshots [[Screenshots|Facepunch.Steamworks.Client.Screenshots]]
+* **Screenshots** [[Screenshots|Facepunch.Steamworks.Client.Screenshots]]
 
-* ServerList [[ServerList|Facepunch.Steamworks.Client.ServerList]]
+* **ServerList** [[ServerList|Facepunch.Steamworks.Client.ServerList]]
 
-* Stats [[Stats|Facepunch.Steamworks.Client.Stats]]
+* **Stats** [[Stats|Facepunch.Steamworks.Client.Stats]]
 
-* ulong [[SteamId|Facepunch.Steamworks.Client.SteamId]]
+* **ulong** [[SteamId|Facepunch.Steamworks.Client.SteamId]]
 
-* string [[Username|Facepunch.Steamworks.Client.Username]]
+* **string** [[Username|Facepunch.Steamworks.Client.Username]]
 
-* Voice [[Voice|Facepunch.Steamworks.Client.Voice]]
+* **Voice** [[Voice|Facepunch.Steamworks.Client.Voice]]
 
-* Workshop [[Workshop|Facepunch.Steamworks.Client.Workshop]]
+* **Workshop** [[Workshop|Facepunch.Steamworks.Client.Workshop]]
 
 
 ### Fields
-* Action\<MessageType, string\> [[OnMessage|Facepunch.Steamworks.Client.OnMessage]]
-* Action [[OnUpdate|Facepunch.Steamworks.Client.OnUpdate]]
+* **Action\<MessageType, string\>** [[OnMessage|Facepunch.Steamworks.Client.OnMessage]]
+* **Action** [[OnUpdate|Facepunch.Steamworks.Client.OnUpdate]]

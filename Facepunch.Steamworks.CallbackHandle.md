@@ -1,7 +1,7 @@
 # CallbackHandle
 
 ### Methods
-* void [[Dispose|Facepunch.Steamworks.CallbackHandle.Dispose]](  )
+* **void** [[Dispose|Facepunch.Steamworks.CallbackHandle.Dispose]](  )
 
 ### Properties
 
