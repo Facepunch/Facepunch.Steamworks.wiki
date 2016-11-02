@@ -6,5 +6,4 @@
 ### Properties
 * **int** [[BuildId|Facepunch.Steamworks.App.BuildId]]
 
-
 ### Fields

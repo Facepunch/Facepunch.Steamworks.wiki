@@ -8,45 +8,25 @@
 
 ### Properties
 * **uint** [[AppId|Facepunch.Steamworks.Server.AppId]]
-
 * **ServerAuth** [[Auth|Facepunch.Steamworks.Server.Auth]]
-
 * **int** [[BotCount|Facepunch.Steamworks.Server.BotCount]]
-
 * **string** [[GameDescription|Facepunch.Steamworks.Server.GameDescription]]
-
 * **string** [[GameTags|Facepunch.Steamworks.Server.GameTags]]
-
 * **Inventory** [[Inventory|Facepunch.Steamworks.Server.Inventory]]
-
 * **bool** [[IsValid|Facepunch.Steamworks.Server.IsValid]]
-
 * **bool** [[LoggedOn|Facepunch.Steamworks.Server.LoggedOn]]
-
 * **string** [[MapName|Facepunch.Steamworks.Server.MapName]]
-
 * **int** [[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]
-
 * **string** [[ModDir|Facepunch.Steamworks.Server.ModDir]]
-
 * **Networking** [[Networking|Facepunch.Steamworks.Server.Networking]]
-
 * **bool** [[Passworded|Facepunch.Steamworks.Server.Passworded]]
-
 * **string** [[Product|Facepunch.Steamworks.Server.Product]]
-
 * **ServerQuery** [[Query|Facepunch.Steamworks.Server.Query]]
-
 * **string** [[ServerName|Facepunch.Steamworks.Server.ServerName]]
-
 * **ServerStats** [[Stats|Facepunch.Steamworks.Server.Stats]]
-
 * **ulong** [[SteamId|Facepunch.Steamworks.Server.SteamId]]
-
 * **string** [[Username|Facepunch.Steamworks.Server.Username]]
-
 * **Workshop** [[Workshop|Facepunch.Steamworks.Server.Workshop]]
-
 
 ### Fields
 * **Action\<MessageType, string\>** [[OnMessage|Facepunch.Steamworks.Server.OnMessage]]

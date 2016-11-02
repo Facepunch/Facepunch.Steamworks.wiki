@@ -6,5 +6,4 @@
 ### Properties
 * **bool** [[UseThisCall|Facepunch.Steamworks.Config.UseThisCall]]
 
-
 ### Fields

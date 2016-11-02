@@ -7,13 +7,9 @@
 
 ### Properties
 * **DateTime** [[LastVoiceRecordTime|Facepunch.Steamworks.Voice.LastVoiceRecordTime]]
-
 * **uint** [[OptimalSampleRate|Facepunch.Steamworks.Voice.OptimalSampleRate]]
-
 * **TimeSpan** [[TimeSinceLastVoiceRecord|Facepunch.Steamworks.Voice.TimeSinceLastVoiceRecord]]
-
 * **bool** [[WantsRecording|Facepunch.Steamworks.Voice.WantsRecording]]
-
 
 ### Fields
 * **Action\<IntPtr, int\>** [[OnCompressedData|Facepunch.Steamworks.Voice.OnCompressedData]]
