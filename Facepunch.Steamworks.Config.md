@@ -1,10 +1,10 @@
 # Config
 
 ### Methods
-* `void` [[ForcePlatform|Facepunch.Steamworks.Config.ForcePlatform]]( `OperatingSystem` **os**, `Architecture` **arch** )
+* void [[ForcePlatform|Facepunch.Steamworks.Config.ForcePlatform]]( OperatingSystem **os**, Architecture **arch** )
 
 ### Properties
-* `bool` [[UseThisCall|Facepunch.Steamworks.Config.UseThisCall]]
+* bool [[UseThisCall|Facepunch.Steamworks.Config.UseThisCall]]
 
 
 ### Fields

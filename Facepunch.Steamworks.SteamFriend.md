@@ -1,31 +1,31 @@
 # SteamFriend
 
 ### Methods
-* `void` [[Refresh|Facepunch.Steamworks.SteamFriend.Refresh]](  )
+* void [[Refresh|Facepunch.Steamworks.SteamFriend.Refresh]](  )
 
 ### Properties
-* `ulong` [[CurrentAppId|Facepunch.Steamworks.SteamFriend.CurrentAppId]]
+* ulong [[CurrentAppId|Facepunch.Steamworks.SteamFriend.CurrentAppId]]
 
-* `ulong` [[Id|Facepunch.Steamworks.SteamFriend.Id]]
+* ulong [[Id|Facepunch.Steamworks.SteamFriend.Id]]
 
-* `bool` [[IsBlocked|Facepunch.Steamworks.SteamFriend.IsBlocked]]
+* bool [[IsBlocked|Facepunch.Steamworks.SteamFriend.IsBlocked]]
 
-* `bool` [[IsFriend|Facepunch.Steamworks.SteamFriend.IsFriend]]
+* bool [[IsFriend|Facepunch.Steamworks.SteamFriend.IsFriend]]
 
-* `bool` [[IsOnline|Facepunch.Steamworks.SteamFriend.IsOnline]]
+* bool [[IsOnline|Facepunch.Steamworks.SteamFriend.IsOnline]]
 
-* `bool` [[IsPlaying|Facepunch.Steamworks.SteamFriend.IsPlaying]]
+* bool [[IsPlaying|Facepunch.Steamworks.SteamFriend.IsPlaying]]
 
-* `bool` [[IsPlayingThisGame|Facepunch.Steamworks.SteamFriend.IsPlayingThisGame]]
+* bool [[IsPlayingThisGame|Facepunch.Steamworks.SteamFriend.IsPlayingThisGame]]
 
-* `int` [[ServerGamePort|Facepunch.Steamworks.SteamFriend.ServerGamePort]]
+* int [[ServerGamePort|Facepunch.Steamworks.SteamFriend.ServerGamePort]]
 
-* `UInt32` [[ServerIp|Facepunch.Steamworks.SteamFriend.ServerIp]]
+* uint [[ServerIp|Facepunch.Steamworks.SteamFriend.ServerIp]]
 
-* `ulong` [[ServerLobbyId|Facepunch.Steamworks.SteamFriend.ServerLobbyId]]
+* ulong [[ServerLobbyId|Facepunch.Steamworks.SteamFriend.ServerLobbyId]]
 
-* `int` [[ServerQueryPort|Facepunch.Steamworks.SteamFriend.ServerQueryPort]]
+* int [[ServerQueryPort|Facepunch.Steamworks.SteamFriend.ServerQueryPort]]
 
 
 ### Fields
-* `string` [[Name|Facepunch.Steamworks.SteamFriend.Name]]
+* string [[Name|Facepunch.Steamworks.SteamFriend.Name]]

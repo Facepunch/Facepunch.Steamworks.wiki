@@ -1,53 +1,53 @@
 # Server
 
 ### Methods
-* `void` [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
-* `void` [[SetKey|Facepunch.Steamworks.Server.SetKey]]( `string` **Key**, `string` **Value** )
-* `void` [[Update|Facepunch.Steamworks.Server.Update]](  )
-* `void` [[UpdatePlayer|Facepunch.Steamworks.Server.UpdatePlayer]]( `ulong` **steamid**, `string` **name**, `int` **score** )
+* void [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
+* void [[SetKey|Facepunch.Steamworks.Server.SetKey]]( string **Key**, string **Value** )
+* void [[Update|Facepunch.Steamworks.Server.Update]](  )
+* void [[UpdatePlayer|Facepunch.Steamworks.Server.UpdatePlayer]]( ulong **steamid**, string **name**, int **score** )
 
 ### Properties
-* `UInt32` [[AppId|Facepunch.Steamworks.Server.AppId]]
+* uint [[AppId|Facepunch.Steamworks.Server.AppId]]
 
-* `ServerAuth` [[Auth|Facepunch.Steamworks.Server.Auth]]
+* ServerAuth [[Auth|Facepunch.Steamworks.Server.Auth]]
 
-* `int` [[BotCount|Facepunch.Steamworks.Server.BotCount]]
+* int [[BotCount|Facepunch.Steamworks.Server.BotCount]]
 
-* `string` [[GameDescription|Facepunch.Steamworks.Server.GameDescription]]
+* string [[GameDescription|Facepunch.Steamworks.Server.GameDescription]]
 
-* `string` [[GameTags|Facepunch.Steamworks.Server.GameTags]]
+* string [[GameTags|Facepunch.Steamworks.Server.GameTags]]
 
-* `Inventory` [[Inventory|Facepunch.Steamworks.Server.Inventory]]
+* Inventory [[Inventory|Facepunch.Steamworks.Server.Inventory]]
 
-* `bool` [[IsValid|Facepunch.Steamworks.Server.IsValid]]
+* bool [[IsValid|Facepunch.Steamworks.Server.IsValid]]
 
-* `bool` [[LoggedOn|Facepunch.Steamworks.Server.LoggedOn]]
+* bool [[LoggedOn|Facepunch.Steamworks.Server.LoggedOn]]
 
-* `string` [[MapName|Facepunch.Steamworks.Server.MapName]]
+* string [[MapName|Facepunch.Steamworks.Server.MapName]]
 
-* `int` [[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]
+* int [[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]
 
-* `string` [[ModDir|Facepunch.Steamworks.Server.ModDir]]
+* string [[ModDir|Facepunch.Steamworks.Server.ModDir]]
 
-* `Networking` [[Networking|Facepunch.Steamworks.Server.Networking]]
+* Networking [[Networking|Facepunch.Steamworks.Server.Networking]]
 
-* `bool` [[Passworded|Facepunch.Steamworks.Server.Passworded]]
+* bool [[Passworded|Facepunch.Steamworks.Server.Passworded]]
 
-* `string` [[Product|Facepunch.Steamworks.Server.Product]]
+* string [[Product|Facepunch.Steamworks.Server.Product]]
 
-* `ServerQuery` [[Query|Facepunch.Steamworks.Server.Query]]
+* ServerQuery [[Query|Facepunch.Steamworks.Server.Query]]
 
-* `string` [[ServerName|Facepunch.Steamworks.Server.ServerName]]
+* string [[ServerName|Facepunch.Steamworks.Server.ServerName]]
 
-* `ServerStats` [[Stats|Facepunch.Steamworks.Server.Stats]]
+* ServerStats [[Stats|Facepunch.Steamworks.Server.Stats]]
 
-* `ulong` [[SteamId|Facepunch.Steamworks.Server.SteamId]]
+* ulong [[SteamId|Facepunch.Steamworks.Server.SteamId]]
 
-* `string` [[Username|Facepunch.Steamworks.Server.Username]]
+* string [[Username|Facepunch.Steamworks.Server.Username]]
 
-* `Workshop` [[Workshop|Facepunch.Steamworks.Server.Workshop]]
+* Workshop [[Workshop|Facepunch.Steamworks.Server.Workshop]]
 
 
 ### Fields
-* `Action\<MessageType, string\>` [[OnMessage|Facepunch.Steamworks.Server.OnMessage]]
-* `Action` [[OnUpdate|Facepunch.Steamworks.Server.OnUpdate]]
+* Action\<MessageType, string\> [[OnMessage|Facepunch.Steamworks.Server.OnMessage]]
+* Action [[OnUpdate|Facepunch.Steamworks.Server.OnUpdate]]

@@ -1,20 +1,20 @@
 # Image
 
 ### Methods
-* `Color` [[GetPixel|Facepunch.Steamworks.Image.GetPixel]]( `int` **x**, `int` **y** )
+* Color [[GetPixel|Facepunch.Steamworks.Image.GetPixel]]( int **x**, int **y** )
 
 ### Properties
-* `Byte[]` [[Data|Facepunch.Steamworks.Image.Data]]
+* Byte[] [[Data|Facepunch.Steamworks.Image.Data]]
 
-* `int` [[Height|Facepunch.Steamworks.Image.Height]]
+* int [[Height|Facepunch.Steamworks.Image.Height]]
 
-* `int` [[Id|Facepunch.Steamworks.Image.Id]]
+* int [[Id|Facepunch.Steamworks.Image.Id]]
 
-* `bool` [[IsError|Facepunch.Steamworks.Image.IsError]]
+* bool [[IsError|Facepunch.Steamworks.Image.IsError]]
 
-* `bool` [[IsLoaded|Facepunch.Steamworks.Image.IsLoaded]]
+* bool [[IsLoaded|Facepunch.Steamworks.Image.IsLoaded]]
 
-* `int` [[Width|Facepunch.Steamworks.Image.Width]]
+* int [[Width|Facepunch.Steamworks.Image.Width]]
 
 
 ### Fields
