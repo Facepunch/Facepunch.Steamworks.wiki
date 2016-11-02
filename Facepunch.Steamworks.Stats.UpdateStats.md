@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Stats|Facepunch.Steamworks.Stats]].UpdateStats
-## **void** [[UpdateStats|Facepunch.Steamworks.Stats.UpdateStats]](  )
+# UpdateStats
+```
+Method
+```
 ```
 No documentation available
 ```

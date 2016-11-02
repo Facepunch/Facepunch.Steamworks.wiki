@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Workshop|Facepunch.Steamworks.Workshop]].Dispose
-## **void** [[Dispose|Facepunch.Steamworks.Workshop.Dispose]](  )
+# Dispose
+```
+Method
+```
 ```
 No documentation available
 ```

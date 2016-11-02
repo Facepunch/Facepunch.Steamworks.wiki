@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Overlay|Facepunch.Steamworks.Overlay]].OpenAchievements
-## **void** [[OpenAchievements|Facepunch.Steamworks.Overlay.OpenAchievements]]( **ulong** steamid )
+# OpenAchievements
+```
+Method
+```
 ```
 No documentation available
 ```

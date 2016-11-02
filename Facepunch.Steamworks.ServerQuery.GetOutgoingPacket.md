@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.ServerQuery|Facepunch.Steamworks.ServerQuery]].GetOutgoingPacket
-## **bool** [[GetOutgoingPacket|Facepunch.Steamworks.ServerQuery.GetOutgoingPacket]]( **Packet&** packet )
+# GetOutgoingPacket
+```
+Method
+```
 ```
 No documentation available
 ```

@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.CallbackHandle|Facepunch.Steamworks.CallbackHandle]].Dispose
-## **void** [[Dispose|Facepunch.Steamworks.CallbackHandle.Dispose]](  )
+# Dispose
+```
+Method
+```
 ```
 No documentation available
 ```

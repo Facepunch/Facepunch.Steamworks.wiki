@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.BaseSteamworks|Facepunch.Steamworks.BaseSteamworks]].SetupCommonInterfaces
-## **void** [[SetupCommonInterfaces|Facepunch.Steamworks.BaseSteamworks.SetupCommonInterfaces]](  )
+# SetupCommonInterfaces
+```
+Method
+```
 ```
 No documentation available
 ```

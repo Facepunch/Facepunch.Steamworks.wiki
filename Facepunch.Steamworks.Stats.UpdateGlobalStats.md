@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Stats|Facepunch.Steamworks.Stats]].UpdateGlobalStats
-## **void** [[UpdateGlobalStats|Facepunch.Steamworks.Stats.UpdateGlobalStats]]( **int** days )
+# UpdateGlobalStats
+```
+Method
+```
 ```
 No documentation available
 ```

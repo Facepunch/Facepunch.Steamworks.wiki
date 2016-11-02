@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Inventory|Facepunch.Steamworks.Inventory]].CreateDefinition
-## **Definition** [[CreateDefinition|Facepunch.Steamworks.Inventory.CreateDefinition]]( **int** id )
+# CreateDefinition
+```
+Method
+```
 ```
 No documentation available
 ```

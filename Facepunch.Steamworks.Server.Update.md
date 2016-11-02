@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Server|Facepunch.Steamworks.Server]].Update
-## **void** [[Update|Facepunch.Steamworks.Server.Update]](  )
+# Update
+```
+Method
+```
 ```
 Should be called at least once every frame
 ```

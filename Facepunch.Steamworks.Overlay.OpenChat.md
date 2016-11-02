@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Overlay|Facepunch.Steamworks.Overlay]].OpenChat
-## **void** [[OpenChat|Facepunch.Steamworks.Overlay.OpenChat]]( **ulong** steamid )
+# OpenChat
+```
+Method
+```
 ```
 No documentation available
 ```

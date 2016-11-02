@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.ServerList|Facepunch.Steamworks.ServerList]].Favourites
-## **Request** [[Favourites|Facepunch.Steamworks.ServerList.Favourites]](  )
+# Favourites
+```
+Method
+```
 ```
 Favourite filters don't seem to work, so we don't bother.
             You should apply them post process'dly

@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Voice|Facepunch.Steamworks.Voice]].Decompress
-## **bool** [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( **IntPtr** input, **int** inputoffset, **int** inputsize, **MemoryStream** output, **uint** samepleRate )
+# Decompress
+```
+Method
+```
 ```
 No documentation available
 ```

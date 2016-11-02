@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Workshop|Facepunch.Steamworks.Workshop]].GetItem
-## **Item** [[GetItem|Facepunch.Steamworks.Workshop.GetItem]]( **ulong** itemid )
+# GetItem
+```
+Method
+```
 ```
 No documentation available
 ```

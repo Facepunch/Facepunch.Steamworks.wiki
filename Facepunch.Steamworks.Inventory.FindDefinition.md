@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Inventory|Facepunch.Steamworks.Inventory]].FindDefinition
-## **Definition** [[FindDefinition|Facepunch.Steamworks.Inventory.FindDefinition]]( **int** DefinitionId )
+# FindDefinition
+```
+Method
+```
 ```
 No documentation available
 ```

@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Friends|Facepunch.Steamworks.Friends]].GetName
-## **string** [[GetName|Facepunch.Steamworks.Friends.GetName]]( **ulong** steamid )
+# GetName
+```
+Method
+```
 ```
 No documentation available
 ```

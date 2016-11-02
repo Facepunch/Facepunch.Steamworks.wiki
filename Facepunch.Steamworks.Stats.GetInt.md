@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Stats|Facepunch.Steamworks.Stats]].GetInt
-## **int** [[GetInt|Facepunch.Steamworks.Stats.GetInt]]( **string** name )
+# GetInt
+```
+Method
+```
 ```
 No documentation available
 ```

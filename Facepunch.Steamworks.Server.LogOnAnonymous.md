@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Server|Facepunch.Steamworks.Server]].LogOnAnonymous
-## **void** [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
+# LogOnAnonymous
+```
+Method
+```
 ```
 Log onto Steam anonymously
 ```

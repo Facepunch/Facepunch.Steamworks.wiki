@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Friends|Facepunch.Steamworks.Friends]].GetAvatar
-## **Image** [[GetAvatar|Facepunch.Steamworks.Friends.GetAvatar]]( **AvatarSize** size, **ulong** steamid )
+# GetAvatar
+```
+Method
+```
 ```
 No documentation available
 ```

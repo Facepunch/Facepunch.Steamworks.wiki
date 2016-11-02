@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Inventory|Facepunch.Steamworks.Inventory]].Refresh
-## **void** [[Refresh|Facepunch.Steamworks.Inventory.Refresh]](  )
+# Refresh
+```
+Method
+```
 ```
 Call this to retrieve the items.
             Note that if this has already been called it won't

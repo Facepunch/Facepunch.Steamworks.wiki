@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Inventory|Facepunch.Steamworks.Inventory]].PlaytimeHeartbeat
-## **void** [[PlaytimeHeartbeat|Facepunch.Steamworks.Inventory.PlaytimeHeartbeat]](  )
+# PlaytimeHeartbeat
+```
+Method
+```
 ```
 Call this at least every two minutes, every frame doesn't hurt.
             You should call it when you consider it active play time.

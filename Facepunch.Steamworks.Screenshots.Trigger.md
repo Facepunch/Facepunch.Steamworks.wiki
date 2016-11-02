@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Screenshots|Facepunch.Steamworks.Screenshots]].Trigger
-## **void** [[Trigger|Facepunch.Steamworks.Screenshots.Trigger]](  )
+# Trigger
+```
+Method
+```
 ```
 No documentation available
 ```

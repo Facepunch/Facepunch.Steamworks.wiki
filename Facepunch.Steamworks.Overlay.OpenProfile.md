@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Overlay|Facepunch.Steamworks.Overlay]].OpenProfile
-## **void** [[OpenProfile|Facepunch.Steamworks.Overlay.OpenProfile]]( **ulong** steamid )
+# OpenProfile
+```
+Method
+```
 ```
 No documentation available
 ```

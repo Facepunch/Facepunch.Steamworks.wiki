@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.App|Facepunch.Steamworks.App]].MarkContentCorrupt
-## **void** [[MarkContentCorrupt|Facepunch.Steamworks.App.MarkContentCorrupt]]( **bool** missingFilesOnly )
+# MarkContentCorrupt
+```
+Method
+```
 ```
 No documentation available
 ```

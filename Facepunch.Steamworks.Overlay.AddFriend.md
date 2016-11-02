@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Overlay|Facepunch.Steamworks.Overlay]].AddFriend
-## **void** [[AddFriend|Facepunch.Steamworks.Overlay.AddFriend]]( **ulong** steamid )
+# AddFriend
+```
+Method
+```
 ```
 No documentation available
 ```

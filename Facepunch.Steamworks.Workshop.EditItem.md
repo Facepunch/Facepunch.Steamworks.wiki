@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Workshop|Facepunch.Steamworks.Workshop]].EditItem
-## **Editor** [[EditItem|Facepunch.Steamworks.Workshop.EditItem]]( **ulong** itemId )
+# EditItem
+```
+Method
+```
 ```
 No documentation available
 ```

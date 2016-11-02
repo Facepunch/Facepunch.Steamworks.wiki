@@ -1,5 +1,7 @@
-### [[Facepunch.Steamworks.Workshop|Facepunch.Steamworks.Workshop]].CreateItem
-## **Editor** [[CreateItem|Facepunch.Steamworks.Workshop.CreateItem]]( **ItemType** type )
+# CreateItem
+```
+Method
+```
 ```
 No documentation available
 ```
