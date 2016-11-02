@@ -3,6 +3,7 @@
 ```
 void OpenChat( ulong steamid )
 ```
+## Summary
 ```
 No documentation available
 ```

@@ -3,6 +3,7 @@
 ```
 void Dispose(  )
 ```
+## Summary
 ```
 No documentation available
 ```

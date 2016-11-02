@@ -3,6 +3,7 @@
 ```
 Query CreateQuery(  )
 ```
+## Summary
 ```
 No documentation available
 ```

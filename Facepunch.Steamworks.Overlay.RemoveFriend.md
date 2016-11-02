@@ -3,6 +3,7 @@
 ```
 void RemoveFriend( ulong steamid )
 ```
+## Summary
 ```
 No documentation available
 ```
