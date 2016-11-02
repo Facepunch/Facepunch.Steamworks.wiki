@@ -1,6 +1,7 @@
 # Dispose
+## Method
 ```
-Method
+void Dispose(  )
 ```
 ```
 No documentation available

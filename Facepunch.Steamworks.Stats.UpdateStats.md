@@ -1,6 +1,7 @@
 # UpdateStats
+## Method
 ```
-Method
+void UpdateStats(  )
 ```
 ```
 No documentation available

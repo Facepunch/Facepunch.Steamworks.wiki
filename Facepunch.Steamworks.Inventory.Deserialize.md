@@ -1,6 +1,7 @@
 # Deserialize
+## Method
 ```
-Method
+Result Deserialize( byte[] data, int dataLength )
 ```
 ```
 No documentation available

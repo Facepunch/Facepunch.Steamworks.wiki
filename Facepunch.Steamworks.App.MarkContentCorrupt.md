@@ -1,6 +1,7 @@
 # MarkContentCorrupt
+## Method
 ```
-Method
+void MarkContentCorrupt( bool missingFilesOnly )
 ```
 ```
 No documentation available

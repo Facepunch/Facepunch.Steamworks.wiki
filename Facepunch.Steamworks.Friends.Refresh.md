@@ -1,6 +1,7 @@
 # Refresh
+## Method
 ```
-Method
+void Refresh(  )
 ```
 ```
 No documentation available

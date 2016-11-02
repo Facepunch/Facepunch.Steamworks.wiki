@@ -1,6 +1,7 @@
 # OpenUserPage
+## Method
 ```
-Method
+void OpenUserPage( string name, ulong steamid )
 ```
 ```
 No documentation available

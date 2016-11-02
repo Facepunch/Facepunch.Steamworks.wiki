@@ -1,6 +1,7 @@
 # EditItem
+## Method
 ```
-Method
+Editor EditItem( ulong itemId )
 ```
 ```
 No documentation available

@@ -1,6 +1,7 @@
 # Trigger
+## Method
 ```
-Method
+void Trigger(  )
 ```
 ```
 No documentation available

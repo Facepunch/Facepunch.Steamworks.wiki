@@ -1,6 +1,7 @@
 # SetKey
+## Method
 ```
-Method
+void SetKey( string Key, string Value )
 ```
 ```
 No documentation available

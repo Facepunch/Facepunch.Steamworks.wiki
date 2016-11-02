@@ -1,6 +1,7 @@
 # GetGlobalInt
+## Method
 ```
-Method
+Int64 GetGlobalInt( string name )
 ```
 ```
 No documentation available

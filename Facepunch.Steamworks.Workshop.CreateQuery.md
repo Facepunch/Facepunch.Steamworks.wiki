@@ -1,6 +1,7 @@
 # CreateQuery
+## Method
 ```
-Method
+Query CreateQuery(  )
 ```
 ```
 No documentation available

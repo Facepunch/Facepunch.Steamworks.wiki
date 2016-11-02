@@ -1,6 +1,7 @@
 # OpenTrade
+## Method
 ```
-Method
+void OpenTrade( ulong steamid )
 ```
 ```
 No documentation available

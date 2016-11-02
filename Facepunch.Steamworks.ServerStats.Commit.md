@@ -1,6 +1,7 @@
 # Commit
+## Method
 ```
-Method
+void Commit( ulong steamid )
 ```
 ```
 No documentation available

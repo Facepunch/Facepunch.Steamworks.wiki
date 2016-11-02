@@ -1,6 +1,7 @@
 # GetOutgoingPacket
+## Method
 ```
-Method
+bool GetOutgoingPacket( Packet& packet )
 ```
 ```
 No documentation available

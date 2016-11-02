@@ -1,6 +1,7 @@
 # Internet
+## Method
 ```
-Method
+Request Internet( Filter filter )
 ```
 ```
 No documentation available

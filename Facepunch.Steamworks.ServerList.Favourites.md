@@ -1,6 +1,7 @@
 # Favourites
+## Method
 ```
-Method
+Request Favourites(  )
 ```
 ```
 Favourite filters don't seem to work, so we don't bother.

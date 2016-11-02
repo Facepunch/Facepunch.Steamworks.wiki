@@ -1,6 +1,7 @@
 # PlaytimeHeartbeat
+## Method
 ```
-Method
+void PlaytimeHeartbeat(  )
 ```
 ```
 Call this at least every two minutes, every frame doesn't hurt.

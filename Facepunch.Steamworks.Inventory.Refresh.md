@@ -1,6 +1,7 @@
 # Refresh
+## Method
 ```
-Method
+void Refresh(  )
 ```
 ```
 Call this to retrieve the items.

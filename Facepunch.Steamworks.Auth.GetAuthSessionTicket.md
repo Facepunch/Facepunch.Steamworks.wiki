@@ -1,6 +1,7 @@
 # GetAuthSessionTicket
+## Method
 ```
-Method
+Ticket GetAuthSessionTicket(  )
 ```
 ```
 Creates an auth ticket. 

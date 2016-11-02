@@ -1,6 +1,7 @@
 # CreateItem
+## Method
 ```
-Method
+Editor CreateItem( ItemType type )
 ```
 ```
 No documentation available

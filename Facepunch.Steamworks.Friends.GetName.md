@@ -1,6 +1,7 @@
 # GetName
+## Method
 ```
-Method
+string GetName( ulong steamid )
 ```
 ```
 No documentation available

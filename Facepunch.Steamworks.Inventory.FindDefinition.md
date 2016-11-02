@@ -1,6 +1,7 @@
 # FindDefinition
+## Method
 ```
-Method
+Definition FindDefinition( int DefinitionId )
 ```
 ```
 No documentation available

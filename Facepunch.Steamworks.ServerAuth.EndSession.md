@@ -1,6 +1,7 @@
 # EndSession
+## Method
 ```
-Method
+void EndSession( ulong steamid )
 ```
 ```
 No documentation available

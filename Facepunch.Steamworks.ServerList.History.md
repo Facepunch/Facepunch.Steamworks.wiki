@@ -1,6 +1,7 @@
 # History
+## Method
 ```
-Method
+Request History(  )
 ```
 ```
 History filters don't seem to work, so we don't bother.

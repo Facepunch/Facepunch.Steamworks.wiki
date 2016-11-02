@@ -1,6 +1,7 @@
 # IsFavourite
+## Method
 ```
-Method
+bool IsFavourite( Server server )
 ```
 ```
 No documentation available

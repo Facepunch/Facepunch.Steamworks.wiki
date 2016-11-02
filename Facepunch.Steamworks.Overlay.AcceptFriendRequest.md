@@ -1,6 +1,7 @@
 # AcceptFriendRequest
+## Method
 ```
-Method
+void AcceptFriendRequest( ulong steamid )
 ```
 ```
 No documentation available

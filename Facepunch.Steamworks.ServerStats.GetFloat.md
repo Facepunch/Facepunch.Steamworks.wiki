@@ -1,6 +1,7 @@
 # GetFloat
+## Method
 ```
-Method
+Single GetFloat( ulong steamid, string name, Single defaultValue )
 ```
 ```
 No documentation available

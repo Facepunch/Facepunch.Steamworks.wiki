@@ -1,6 +1,7 @@
 # Update
+## Method
 ```
-Method
+void Update(  )
 ```
 ```
 No documentation available
