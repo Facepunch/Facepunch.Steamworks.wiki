@@ -1,28 +1,17 @@
 # Friends
 
-## Methods
-##### `SteamFriend` [[Get|Facepunch.Steamworks.Friends.Get]]( `ulong` **steamid** )
-*No documentation available*
+### Methods
+* `SteamFriend` [[Get|Facepunch.Steamworks.Friends.Get]]( `ulong` **steamid** )
+* `Image` [[GetAvatar|Facepunch.Steamworks.Friends.GetAvatar]]( `AvatarSize` **size**, `ulong` **steamid** )
+* `string` [[GetName|Facepunch.Steamworks.Friends.GetName]]( `ulong` **steamid** )
+* `void` [[Refresh|Facepunch.Steamworks.Friends.Refresh]](  )
 
-##### `Image` [[GetAvatar|Facepunch.Steamworks.Friends.GetAvatar]]( `AvatarSize` **size**, `ulong` **steamid** )
-*No documentation available*
+### Properties
+* `IEnumerable\<SteamFriend\>` [[All|Facepunch.Steamworks.Friends.All]]
 
-##### `string` [[GetName|Facepunch.Steamworks.Friends.GetName]]( `ulong` **steamid** )
-*No documentation available*
+* `IEnumerable\<SteamFriend\>` [[AllBlocked|Facepunch.Steamworks.Friends.AllBlocked]]
 
-##### `void` [[Refresh|Facepunch.Steamworks.Friends.Refresh]](  )
-*No documentation available*
-
-
-##### Properties
-### `IEnumerable\<SteamFriend\>` [[All|Facepunch.Steamworks.Friends.All]]
-Returns all friends, even blocked, ignored, friend requests etc
-
-### `IEnumerable\<SteamFriend\>` [[AllBlocked|Facepunch.Steamworks.Friends.AllBlocked]]
-*No documentation available*
-
-### `IEnumerable\<SteamFriend\>` [[AllFriends|Facepunch.Steamworks.Friends.AllFriends]]
-*No documentation available*
+* `IEnumerable\<SteamFriend\>` [[AllFriends|Facepunch.Steamworks.Friends.AllFriends]]
 
 
-## Fields
+### Fields

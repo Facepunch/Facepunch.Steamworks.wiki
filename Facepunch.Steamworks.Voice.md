@@ -1,33 +1,22 @@
 # Voice
 
-## Methods
-##### `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `Byte[]` **input**, `MemoryStream` **output**, `UInt32` **samepleRate** )
-*No documentation available*
+### Methods
+* `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `Byte[]` **input**, `MemoryStream` **output**, `UInt32` **samepleRate** )
+* `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `IntPtr` **input**, `int` **inputoffset**, `int` **inputsize**, `MemoryStream` **output**, `UInt32` **samepleRate** )
+* `void` [[Dispose|Facepunch.Steamworks.Voice.Dispose]](  )
 
-##### `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `IntPtr` **input**, `int` **inputoffset**, `int` **inputsize**, `MemoryStream` **output**, `UInt32` **samepleRate** )
-*No documentation available*
+### Properties
+* `DateTime` [[LastVoiceRecordTime|Facepunch.Steamworks.Voice.LastVoiceRecordTime]]
 
-##### `void` [[Dispose|Facepunch.Steamworks.Voice.Dispose]](  )
-*No documentation available*
+* `UInt32` [[OptimalSampleRate|Facepunch.Steamworks.Voice.OptimalSampleRate]]
 
+* `TimeSpan` [[TimeSinceLastVoiceRecord|Facepunch.Steamworks.Voice.TimeSinceLastVoiceRecord]]
 
-##### Properties
-### `DateTime` [[LastVoiceRecordTime|Facepunch.Steamworks.Voice.LastVoiceRecordTime]]
-The last time voice was detected, recorded
-
-### `UInt32` [[OptimalSampleRate|Facepunch.Steamworks.Voice.OptimalSampleRate]]
-Returns the optimal sample rate for voice - according to Steam
-
-### `TimeSpan` [[TimeSinceLastVoiceRecord|Facepunch.Steamworks.Voice.TimeSinceLastVoiceRecord]]
-*No documentation available*
-
-### `bool` [[WantsRecording|Facepunch.Steamworks.Voice.WantsRecording]]
-If set to true we are listening to the mic. 
-            You should usually toggle this with the press of a key for push to talk.
+* `bool` [[WantsRecording|Facepunch.Steamworks.Voice.WantsRecording]]
 
 
-## Fields
-### OnCompressedData
-### OnUncompressedData
-### IsRecording
-### DesiredSampleRate
+### Fields
+* `Action\<IntPtr, int\>` [[OnCompressedData|Facepunch.Steamworks.Voice.OnCompressedData]]
+* `Action\<IntPtr, int\>` [[OnUncompressedData|Facepunch.Steamworks.Voice.OnUncompressedData]]
+* `bool` [[IsRecording|Facepunch.Steamworks.Voice.IsRecording]]
+* `UInt32` [[DesiredSampleRate|Facepunch.Steamworks.Voice.DesiredSampleRate]]

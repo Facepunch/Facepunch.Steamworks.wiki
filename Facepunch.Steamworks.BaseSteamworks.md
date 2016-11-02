@@ -1,33 +1,22 @@
 # BaseSteamworks
 
-## Methods
-##### `void` [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
-*No documentation available*
+### Methods
+* `void` [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
+* `void` [[SetupCommonInterfaces|Facepunch.Steamworks.BaseSteamworks.SetupCommonInterfaces]](  )
+* `void` [[Update|Facepunch.Steamworks.BaseSteamworks.Update]](  )
 
-##### `void` [[SetupCommonInterfaces|Facepunch.Steamworks.BaseSteamworks.SetupCommonInterfaces]](  )
-*No documentation available*
+### Properties
+* `UInt32` [[AppId|Facepunch.Steamworks.BaseSteamworks.AppId]]
 
-##### `void` [[Update|Facepunch.Steamworks.BaseSteamworks.Update]](  )
-*No documentation available*
+* `Inventory` [[Inventory|Facepunch.Steamworks.BaseSteamworks.Inventory]]
 
+* `bool` [[IsValid|Facepunch.Steamworks.BaseSteamworks.IsValid]]
 
-##### Properties
-### `UInt32` [[AppId|Facepunch.Steamworks.BaseSteamworks.AppId]]
-Current running program's AppId
+* `Networking` [[Networking|Facepunch.Steamworks.BaseSteamworks.Networking]]
 
-### `Inventory` [[Inventory|Facepunch.Steamworks.BaseSteamworks.Inventory]]
-*No documentation available*
-
-### `bool` [[IsValid|Facepunch.Steamworks.BaseSteamworks.IsValid]]
-*No documentation available*
-
-### `Networking` [[Networking|Facepunch.Steamworks.BaseSteamworks.Networking]]
-*No documentation available*
-
-### `Workshop` [[Workshop|Facepunch.Steamworks.BaseSteamworks.Workshop]]
-*No documentation available*
+* `Workshop` [[Workshop|Facepunch.Steamworks.BaseSteamworks.Workshop]]
 
 
-## Fields
-### OnMessage
-### OnUpdate
+### Fields
+* `Action\<MessageType, string\>` [[OnMessage|Facepunch.Steamworks.BaseSteamworks.OnMessage]]
+* `Action` [[OnUpdate|Facepunch.Steamworks.BaseSteamworks.OnUpdate]]

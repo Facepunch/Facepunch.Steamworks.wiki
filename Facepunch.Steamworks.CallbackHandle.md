@@ -1,10 +1,8 @@
 # CallbackHandle
 
-## Methods
-##### `void` [[Dispose|Facepunch.Steamworks.CallbackHandle.Dispose]](  )
-*No documentation available*
+### Methods
+* `void` [[Dispose|Facepunch.Steamworks.CallbackHandle.Dispose]](  )
 
+### Properties
 
-##### Properties
-
-## Fields
+### Fields

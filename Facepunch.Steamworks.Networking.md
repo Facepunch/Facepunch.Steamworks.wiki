@@ -1,16 +1,12 @@
 # Networking
 
-## Methods
-##### `void` [[Dispose|Facepunch.Steamworks.Networking.Dispose]](  )
-*No documentation available*
+### Methods
+* `void` [[Dispose|Facepunch.Steamworks.Networking.Dispose]](  )
+* `bool` [[SendP2PPacket|Facepunch.Steamworks.Networking.SendP2PPacket]]( `ulong` **steamid**, `Byte[]` **data**, `int` **length**, `SendType` **eP2PSendType**, `int` **nChannel** )
 
-##### `bool` [[SendP2PPacket|Facepunch.Steamworks.Networking.SendP2PPacket]]( `ulong` **steamid**, `Byte[]` **data**, `int` **length**, `SendType` **eP2PSendType**, `int` **nChannel** )
-*No documentation available*
+### Properties
 
-
-##### Properties
-
-## Fields
-### OnP2PData
-### OnIncomingConnection
-### OnConnectionFailed
+### Fields
+* `Action\<ulong, MemoryStream, int\>` [[OnP2PData|Facepunch.Steamworks.Networking.OnP2PData]]
+* `Func\<ulong, bool\>` [[OnIncomingConnection|Facepunch.Steamworks.Networking.OnIncomingConnection]]
+* `Action\<ulong, SessionError\>` [[OnConnectionFailed|Facepunch.Steamworks.Networking.OnConnectionFailed]]

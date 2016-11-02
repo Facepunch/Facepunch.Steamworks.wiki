@@ -1,83 +1,53 @@
 # Server
 
-## Methods
-##### `void` [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
-Log onto Steam anonymously
+### Methods
+* `void` [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
+* `void` [[SetKey|Facepunch.Steamworks.Server.SetKey]]( `string` **Key**, `string` **Value** )
+* `void` [[Update|Facepunch.Steamworks.Server.Update]](  )
+* `void` [[UpdatePlayer|Facepunch.Steamworks.Server.UpdatePlayer]]( `ulong` **steamid**, `string` **name**, `int` **score** )
 
-##### `void` [[SetKey|Facepunch.Steamworks.Server.SetKey]]( `string` **Key**, `string` **Value** )
-*No documentation available*
+### Properties
+* `UInt32` [[AppId|Facepunch.Steamworks.Server.AppId]]
 
-##### `void` [[Update|Facepunch.Steamworks.Server.Update]](  )
-Should be called at least once every frame
+* `ServerAuth` [[Auth|Facepunch.Steamworks.Server.Auth]]
 
-##### `void` [[UpdatePlayer|Facepunch.Steamworks.Server.UpdatePlayer]]( `ulong` **steamid**, `string` **name**, `int` **score** )
-*No documentation available*
+* `int` [[BotCount|Facepunch.Steamworks.Server.BotCount]]
 
+* `string` [[GameDescription|Facepunch.Steamworks.Server.GameDescription]]
 
-##### Properties
-### `UInt32` [[AppId|Facepunch.Steamworks.Server.AppId]]
-Current running program's AppId
+* `string` [[GameTags|Facepunch.Steamworks.Server.GameTags]]
 
-### `ServerAuth` [[Auth|Facepunch.Steamworks.Server.Auth]]
-*No documentation available*
+* `Inventory` [[Inventory|Facepunch.Steamworks.Server.Inventory]]
 
-### `int` [[BotCount|Facepunch.Steamworks.Server.BotCount]]
-Gets or sets the current BotCount. 
-            This doesn't enforce any kind of limit, it just updates the master server.
+* `bool` [[IsValid|Facepunch.Steamworks.Server.IsValid]]
 
-### `string` [[GameDescription|Facepunch.Steamworks.Server.GameDescription]]
-Gets or sets the current Product
+* `bool` [[LoggedOn|Facepunch.Steamworks.Server.LoggedOn]]
 
-### `string` [[GameTags|Facepunch.Steamworks.Server.GameTags]]
-Gets or sets the current GameTags
+* `string` [[MapName|Facepunch.Steamworks.Server.MapName]]
 
-### `Inventory` [[Inventory|Facepunch.Steamworks.Server.Inventory]]
-*No documentation available*
+* `int` [[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]
 
-### `bool` [[IsValid|Facepunch.Steamworks.Server.IsValid]]
-*No documentation available*
+* `string` [[ModDir|Facepunch.Steamworks.Server.ModDir]]
 
-### `bool` [[LoggedOn|Facepunch.Steamworks.Server.LoggedOn]]
-*No documentation available*
+* `Networking` [[Networking|Facepunch.Steamworks.Server.Networking]]
 
-### `string` [[MapName|Facepunch.Steamworks.Server.MapName]]
-Gets or sets the current Map Name.
+* `bool` [[Passworded|Facepunch.Steamworks.Server.Passworded]]
 
-### `int` [[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]
-Gets or sets the current MaxPlayers. 
-            This doesn't enforce any kind of limit, it just updates the master server.
+* `string` [[Product|Facepunch.Steamworks.Server.Product]]
 
-### `string` [[ModDir|Facepunch.Steamworks.Server.ModDir]]
-Gets or sets the current ModDir
+* `ServerQuery` [[Query|Facepunch.Steamworks.Server.Query]]
 
-### `Networking` [[Networking|Facepunch.Steamworks.Server.Networking]]
-*No documentation available*
+* `string` [[ServerName|Facepunch.Steamworks.Server.ServerName]]
 
-### `bool` [[Passworded|Facepunch.Steamworks.Server.Passworded]]
-Gets or sets the current Passworded
+* `ServerStats` [[Stats|Facepunch.Steamworks.Server.Stats]]
 
-### `string` [[Product|Facepunch.Steamworks.Server.Product]]
-Gets or sets the current Product
+* `ulong` [[SteamId|Facepunch.Steamworks.Server.SteamId]]
 
-### `ServerQuery` [[Query|Facepunch.Steamworks.Server.Query]]
-*No documentation available*
+* `string` [[Username|Facepunch.Steamworks.Server.Username]]
 
-### `string` [[ServerName|Facepunch.Steamworks.Server.ServerName]]
-Gets or sets the current ServerName
-
-### `ServerStats` [[Stats|Facepunch.Steamworks.Server.Stats]]
-*No documentation available*
-
-### `ulong` [[SteamId|Facepunch.Steamworks.Server.SteamId]]
-Current user's SteamId
-
-### `string` [[Username|Facepunch.Steamworks.Server.Username]]
-Current user's Username
-
-### `Workshop` [[Workshop|Facepunch.Steamworks.Server.Workshop]]
-*No documentation available*
+* `Workshop` [[Workshop|Facepunch.Steamworks.Server.Workshop]]
 
 
-## Fields
-### OnMessage
-### OnUpdate
+### Fields
+* `Action\<MessageType, string\>` [[OnMessage|Facepunch.Steamworks.Server.OnMessage]]
+* `Action` [[OnUpdate|Facepunch.Steamworks.Server.OnUpdate]]

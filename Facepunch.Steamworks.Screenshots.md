@@ -1,10 +1,8 @@
 # Screenshots
 
-## Methods
-##### `void` [[Trigger|Facepunch.Steamworks.Screenshots.Trigger]](  )
-*No documentation available*
+### Methods
+* `void` [[Trigger|Facepunch.Steamworks.Screenshots.Trigger]](  )
 
+### Properties
 
-##### Properties
-
-## Fields
+### Fields

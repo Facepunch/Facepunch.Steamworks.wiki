@@ -1,11 +1,8 @@
 # Auth
 
-## Methods
-##### `Ticket` [[GetAuthSessionTicket|Facepunch.Steamworks.Auth.GetAuthSessionTicket]](  )
-Creates an auth ticket. 
-            Which you can send to a server to authenticate that you are who you say you are.
+### Methods
+* `Ticket` [[GetAuthSessionTicket|Facepunch.Steamworks.Auth.GetAuthSessionTicket]](  )
 
+### Properties
 
-##### Properties
-
-## Fields
+### Fields

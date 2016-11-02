@@ -1,63 +1,43 @@
 # Client
 
-## Methods
-##### `void` [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
-*No documentation available*
+### Methods
+* `void` [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
+* `void` [[Update|Facepunch.Steamworks.Client.Update]](  )
 
-##### `void` [[Update|Facepunch.Steamworks.Client.Update]](  )
-Should be called at least once every frame
+### Properties
+* `App` [[App|Facepunch.Steamworks.Client.App]]
 
+* `UInt32` [[AppId|Facepunch.Steamworks.Client.AppId]]
 
-##### Properties
-### `App` [[App|Facepunch.Steamworks.Client.App]]
-*No documentation available*
+* `Auth` [[Auth|Facepunch.Steamworks.Client.Auth]]
 
-### `UInt32` [[AppId|Facepunch.Steamworks.Client.AppId]]
-Current running program's AppId
+* `string` [[BetaName|Facepunch.Steamworks.Client.BetaName]]
 
-### `Auth` [[Auth|Facepunch.Steamworks.Client.Auth]]
-*No documentation available*
+* `Friends` [[Friends|Facepunch.Steamworks.Client.Friends]]
 
-### `string` [[BetaName|Facepunch.Steamworks.Client.BetaName]]
-Current Beta name, if ser
+* `Inventory` [[Inventory|Facepunch.Steamworks.Client.Inventory]]
 
-### `Friends` [[Friends|Facepunch.Steamworks.Client.Friends]]
-*No documentation available*
+* `bool` [[IsValid|Facepunch.Steamworks.Client.IsValid]]
 
-### `Inventory` [[Inventory|Facepunch.Steamworks.Client.Inventory]]
-*No documentation available*
+* `Networking` [[Networking|Facepunch.Steamworks.Client.Networking]]
 
-### `bool` [[IsValid|Facepunch.Steamworks.Client.IsValid]]
-*No documentation available*
+* `Overlay` [[Overlay|Facepunch.Steamworks.Client.Overlay]]
 
-### `Networking` [[Networking|Facepunch.Steamworks.Client.Networking]]
-*No documentation available*
+* `Screenshots` [[Screenshots|Facepunch.Steamworks.Client.Screenshots]]
 
-### `Overlay` [[Overlay|Facepunch.Steamworks.Client.Overlay]]
-*No documentation available*
+* `ServerList` [[ServerList|Facepunch.Steamworks.Client.ServerList]]
 
-### `Screenshots` [[Screenshots|Facepunch.Steamworks.Client.Screenshots]]
-*No documentation available*
+* `Stats` [[Stats|Facepunch.Steamworks.Client.Stats]]
 
-### `ServerList` [[ServerList|Facepunch.Steamworks.Client.ServerList]]
-*No documentation available*
+* `ulong` [[SteamId|Facepunch.Steamworks.Client.SteamId]]
 
-### `Stats` [[Stats|Facepunch.Steamworks.Client.Stats]]
-*No documentation available*
+* `string` [[Username|Facepunch.Steamworks.Client.Username]]
 
-### `ulong` [[SteamId|Facepunch.Steamworks.Client.SteamId]]
-Current user's SteamId
+* `Voice` [[Voice|Facepunch.Steamworks.Client.Voice]]
 
-### `string` [[Username|Facepunch.Steamworks.Client.Username]]
-Current user's Username
-
-### `Voice` [[Voice|Facepunch.Steamworks.Client.Voice]]
-*No documentation available*
-
-### `Workshop` [[Workshop|Facepunch.Steamworks.Client.Workshop]]
-*No documentation available*
+* `Workshop` [[Workshop|Facepunch.Steamworks.Client.Workshop]]
 
 
-## Fields
-### OnMessage
-### OnUpdate
+### Fields
+* `Action\<MessageType, string\>` [[OnMessage|Facepunch.Steamworks.Client.OnMessage]]
+* `Action` [[OnUpdate|Facepunch.Steamworks.Client.OnUpdate]]
