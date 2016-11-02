@@ -1,11 +1,11 @@
 # Image
 
 ## Methods
-### `Color` [[GetPixel|Facepunch.Steamworks.Image.GetPixel]]( `int` **x**, `int` **y** )
+##### `Color` [[GetPixel|Facepunch.Steamworks.Image.GetPixel]]( `int` **x**, `int` **y** )
 *No documentation available*
 
 
-## Properties
+##### Properties
 ### `Byte[]` [[Data|Facepunch.Steamworks.Image.Data]]
 *No documentation available*
 

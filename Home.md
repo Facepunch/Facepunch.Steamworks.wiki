@@ -1,5 +1,11 @@
 # Facepunch.Steamworks
 
+
+## SteamNative
+* [[CallbackIdentifiers|SteamNative.CallbackIdentifiers]]
+* [[Defines|SteamNative.Defines]]
+* [[CallbackHandle|SteamNative.CallbackHandle]]
+
 ## Facepunch.Steamworks
 * [[BaseSteamworks|Facepunch.Steamworks.BaseSteamworks]]
 * [[Inventory|Facepunch.Steamworks.Inventory]]
@@ -21,7 +27,5 @@
 * [[ServerAuth|Facepunch.Steamworks.ServerAuth]]
 * [[ServerQuery|Facepunch.Steamworks.ServerQuery]]
 * [[ServerStats|Facepunch.Steamworks.ServerStats]]
-* [[Color|Facepunch.Steamworks.Color]]
 
 ## Facepunch.Steamworks.Callbacks
-* [[Result|Facepunch.Steamworks.Callbacks.Result]]

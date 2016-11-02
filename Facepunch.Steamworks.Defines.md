@@ -2,7 +2,7 @@
 
 ## Methods
 
-## Properties
+##### Properties
 
 ## Fields
 ### STEAMAPPLIST_INTERFACE_VERSION

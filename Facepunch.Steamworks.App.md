@@ -1,11 +1,11 @@
 # App
 
 ## Methods
-### `void` [[MarkContentCorrupt|Facepunch.Steamworks.App.MarkContentCorrupt]]( `bool` **missingFilesOnly** )
+##### `void` [[MarkContentCorrupt|Facepunch.Steamworks.App.MarkContentCorrupt]]( `bool` **missingFilesOnly** )
 *No documentation available*
 
 
-## Properties
+##### Properties
 ### `int` [[BuildId|Facepunch.Steamworks.App.BuildId]]
 Returns the current BuildId of the game. 
             This is pretty useless, as it isn't guarenteed to return

@@ -1,11 +1,11 @@
 # Config
 
 ## Methods
-### `void` [[ForcePlatform|Facepunch.Steamworks.Config.ForcePlatform]]( `OperatingSystem` **os**, `Architecture` **arch** )
+##### `void` [[ForcePlatform|Facepunch.Steamworks.Config.ForcePlatform]]( `OperatingSystem` **os**, `Architecture` **arch** )
 *No documentation available*
 
 
-## Properties
+##### Properties
 ### `bool` [[UseThisCall|Facepunch.Steamworks.Config.UseThisCall]]
 Some platforms allow/need CallingConvention.ThisCall. If you're crashing with argument null
             errors on certain platforms, try flipping this to true.

@@ -1,20 +1,20 @@
 # Server
 
 ## Methods
-### `void` [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
+##### `void` [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
 Log onto Steam anonymously
 
-### `void` [[SetKey|Facepunch.Steamworks.Server.SetKey]]( `string` **Key**, `string` **Value** )
+##### `void` [[SetKey|Facepunch.Steamworks.Server.SetKey]]( `string` **Key**, `string` **Value** )
 *No documentation available*
 
-### `void` [[Update|Facepunch.Steamworks.Server.Update]](  )
+##### `void` [[Update|Facepunch.Steamworks.Server.Update]](  )
 Should be called at least once every frame
 
-### `void` [[UpdatePlayer|Facepunch.Steamworks.Server.UpdatePlayer]]( `ulong` **steamid**, `string` **name**, `int` **score** )
+##### `void` [[UpdatePlayer|Facepunch.Steamworks.Server.UpdatePlayer]]( `ulong` **steamid**, `string` **name**, `int` **score** )
 *No documentation available*
 
 
-## Properties
+##### Properties
 ### `UInt32` [[AppId|Facepunch.Steamworks.Server.AppId]]
 Current running program's AppId
 

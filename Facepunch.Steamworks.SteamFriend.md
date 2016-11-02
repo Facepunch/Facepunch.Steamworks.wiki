@@ -1,11 +1,11 @@
 # SteamFriend
 
 ## Methods
-### `void` [[Refresh|Facepunch.Steamworks.SteamFriend.Refresh]](  )
+##### `void` [[Refresh|Facepunch.Steamworks.SteamFriend.Refresh]](  )
 *No documentation available*
 
 
-## Properties
+##### Properties
 ### `ulong` [[CurrentAppId|Facepunch.Steamworks.SteamFriend.CurrentAppId]]
 The AppId this guy is playing
 

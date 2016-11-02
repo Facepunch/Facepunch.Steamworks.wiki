@@ -1,17 +1,17 @@
 # Voice
 
 ## Methods
-### `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `Byte[]` **input**, `MemoryStream` **output**, `UInt32` **samepleRate** )
+##### `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `Byte[]` **input**, `MemoryStream` **output**, `UInt32` **samepleRate** )
 *No documentation available*
 
-### `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `IntPtr` **input**, `int` **inputoffset**, `int` **inputsize**, `MemoryStream` **output**, `UInt32` **samepleRate** )
+##### `bool` [[Decompress|Facepunch.Steamworks.Voice.Decompress]]( `IntPtr` **input**, `int` **inputoffset**, `int` **inputsize**, `MemoryStream` **output**, `UInt32` **samepleRate** )
 *No documentation available*
 
-### `void` [[Dispose|Facepunch.Steamworks.Voice.Dispose]](  )
+##### `void` [[Dispose|Facepunch.Steamworks.Voice.Dispose]](  )
 *No documentation available*
 
 
-## Properties
+##### Properties
 ### `DateTime` [[LastVoiceRecordTime|Facepunch.Steamworks.Voice.LastVoiceRecordTime]]
 The last time voice was detected, recorded
 

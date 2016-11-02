@@ -1,14 +1,14 @@
 # Client
 
 ## Methods
-### `void` [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
+##### `void` [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
 *No documentation available*
 
-### `void` [[Update|Facepunch.Steamworks.Client.Update]](  )
+##### `void` [[Update|Facepunch.Steamworks.Client.Update]](  )
 Should be called at least once every frame
 
 
-## Properties
+##### Properties
 ### `App` [[App|Facepunch.Steamworks.Client.App]]
 *No documentation available*
 

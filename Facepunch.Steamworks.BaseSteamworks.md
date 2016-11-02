@@ -1,17 +1,17 @@
 # BaseSteamworks
 
 ## Methods
-### `void` [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
+##### `void` [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
 *No documentation available*
 
-### `void` [[SetupCommonInterfaces|Facepunch.Steamworks.BaseSteamworks.SetupCommonInterfaces]](  )
+##### `void` [[SetupCommonInterfaces|Facepunch.Steamworks.BaseSteamworks.SetupCommonInterfaces]](  )
 *No documentation available*
 
-### `void` [[Update|Facepunch.Steamworks.BaseSteamworks.Update]](  )
+##### `void` [[Update|Facepunch.Steamworks.BaseSteamworks.Update]](  )
 *No documentation available*
 
 
-## Properties
+##### Properties
 ### `UInt32` [[AppId|Facepunch.Steamworks.BaseSteamworks.AppId]]
 Current running program's AppId
 
