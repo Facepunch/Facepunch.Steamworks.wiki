@@ -1,5 +1,9 @@
 # Query
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Block|Facepunch.Steamworks.Query.Block]](  )
 * **void** [[Dispose|Facepunch.Steamworks.Query.Dispose]](  )

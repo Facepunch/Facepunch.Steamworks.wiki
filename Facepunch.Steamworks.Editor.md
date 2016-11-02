@@ -1,5 +1,9 @@
 # Editor
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Delete|Facepunch.Steamworks.Editor.Delete]](  )
 * **void** [[Publish|Facepunch.Steamworks.Editor.Publish]](  )

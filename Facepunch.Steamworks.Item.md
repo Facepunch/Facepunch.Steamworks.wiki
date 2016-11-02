@@ -1,5 +1,9 @@
 # Item
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Download|Facepunch.Steamworks.Item.Download]]( **bool** highPriority )
 * **Editor** [[Edit|Facepunch.Steamworks.Item.Edit]](  )

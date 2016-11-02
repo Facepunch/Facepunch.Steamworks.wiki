@@ -1,5 +1,9 @@
 # SteamAPIWarningMessageHook
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **IAsyncResult** [[BeginInvoke|Facepunch.Steamworks.SteamAPIWarningMessageHook.BeginInvoke]]( **int** nSeverity, **string** pchDebugText, **AsyncCallback** callback, **object** object )
 * **void** [[EndInvoke|Facepunch.Steamworks.SteamAPIWarningMessageHook.EndInvoke]]( **IAsyncResult** result )

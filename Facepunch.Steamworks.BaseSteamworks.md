@@ -1,5 +1,9 @@
 # BaseSteamworks
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
 * **void** [[SetupCommonInterfaces|Facepunch.Steamworks.BaseSteamworks.SetupCommonInterfaces]](  )

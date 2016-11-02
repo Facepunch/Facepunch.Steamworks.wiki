@@ -1,5 +1,9 @@
 # Result
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **bool** [[Block|Facepunch.Steamworks.Result.Block]]( **Single** maxWait )
 * **void** [[Dispose|Facepunch.Steamworks.Result.Dispose]](  )

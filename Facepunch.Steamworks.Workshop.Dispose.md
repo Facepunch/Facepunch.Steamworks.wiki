@@ -5,5 +5,5 @@ void Dispose(  )
 ```
 ## Summary
 ```
-No documentation available
+You should never have to call this manually
 ```

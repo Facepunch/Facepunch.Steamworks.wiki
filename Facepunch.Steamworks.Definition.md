@@ -1,5 +1,9 @@
 # Definition
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **T** [[GetProperty|Facepunch.Steamworks.Definition.GetProperty]]( **string** name )
 * **string** [[GetStringProperty|Facepunch.Steamworks.Definition.GetStringProperty]]( **string** name )

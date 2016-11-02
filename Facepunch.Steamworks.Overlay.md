@@ -1,5 +1,9 @@
 # Overlay
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[AcceptFriendRequest|Facepunch.Steamworks.Overlay.AcceptFriendRequest]]( **ulong** steamid )
 * **void** [[AddFriend|Facepunch.Steamworks.Overlay.AddFriend]]( **ulong** steamid )

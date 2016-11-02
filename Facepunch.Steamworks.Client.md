@@ -1,5 +1,9 @@
 # Client
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
 * **void** [[Update|Facepunch.Steamworks.Client.Update]](  )

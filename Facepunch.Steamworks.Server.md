@@ -1,5 +1,9 @@
 # Server
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[FetchRules|Facepunch.Steamworks.Server.FetchRules]](  )
 

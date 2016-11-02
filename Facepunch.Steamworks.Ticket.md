@@ -1,5 +1,9 @@
 # Ticket
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Cancel|Facepunch.Steamworks.Ticket.Cancel]](  )
 * **void** [[Dispose|Facepunch.Steamworks.Ticket.Dispose]](  )

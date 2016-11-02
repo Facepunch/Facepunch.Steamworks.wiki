@@ -1,5 +1,9 @@
 # ServerList
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[AddToFavourite|Facepunch.Steamworks.ServerList.AddToFavourite]]( **Server** server )
 * **void** [[AddToHistory|Facepunch.Steamworks.ServerList.AddToHistory]]( **Server** server )

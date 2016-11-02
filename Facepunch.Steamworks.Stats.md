@@ -1,5 +1,9 @@
 # Stats
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **Single** [[GetFloat|Facepunch.Steamworks.Stats.GetFloat]]( **string** name )
 * **Double** [[GetGlobalFloat|Facepunch.Steamworks.Stats.GetGlobalFloat]]( **string** name )

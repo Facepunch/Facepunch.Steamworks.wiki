@@ -1,5 +1,9 @@
 # SteamFriend
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Refresh|Facepunch.Steamworks.SteamFriend.Refresh]](  )
 

@@ -1,5 +1,9 @@
 # Image
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **Color** [[GetPixel|Facepunch.Steamworks.Image.GetPixel]]( **int** x, **int** y )
 

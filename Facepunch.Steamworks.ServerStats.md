@@ -1,5 +1,9 @@
 # ServerStats
 
+### Summary
+```
+No documentation available
+```
 ### Methods
 * **void** [[Commit|Facepunch.Steamworks.ServerStats.Commit]]( **ulong** steamid )
 * **Single** [[GetFloat|Facepunch.Steamworks.ServerStats.GetFloat]]( **ulong** steamid, **string** name, **Single** defaultValue )
