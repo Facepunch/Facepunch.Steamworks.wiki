@@ -1,7 +1,0 @@
-# Defines
-
-### Methods
-
-### Properties
-
-### Fields

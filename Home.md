@@ -2,7 +2,6 @@
 
 
 ## SteamNative
-* [[CallbackHandle|SteamNative.CallbackHandle]]
 
 ## Facepunch.Steamworks
 * [[BaseSteamworks|Facepunch.Steamworks.BaseSteamworks]]
