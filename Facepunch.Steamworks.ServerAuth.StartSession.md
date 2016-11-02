@@ -5,5 +5,5 @@ bool StartSession( byte[] data, ulong steamid )
 ```
 ## Summary
 ```
-No documentation available
+Start authorizing a ticket. This user isn't authorized yet. Wait for a call to OnAuthChange.
 ```

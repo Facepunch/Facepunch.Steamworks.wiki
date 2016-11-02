@@ -5,5 +5,5 @@ int GetInt( ulong steamid, string name, int defaultValue )
 ```
 ## Summary
 ```
-No documentation available
+Set the named stat for this user
 ```

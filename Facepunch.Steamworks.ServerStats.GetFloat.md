@@ -5,5 +5,5 @@ Single GetFloat( ulong steamid, string name, Single defaultValue )
 ```
 ## Summary
 ```
-No documentation available
+Set the named stat for this user
 ```

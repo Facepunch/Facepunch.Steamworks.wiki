@@ -5,5 +5,6 @@ Definition FindDefinition( int DefinitionId )
 ```
 ## Summary
 ```
-No documentation available
+You really need me to explain what this does?
+            Use your brains.
 ```

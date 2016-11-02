@@ -5,5 +5,5 @@ void EndSession( ulong steamid )
 ```
 ## Summary
 ```
-No documentation available
+Forget this guy. They're no longer in the game.
 ```

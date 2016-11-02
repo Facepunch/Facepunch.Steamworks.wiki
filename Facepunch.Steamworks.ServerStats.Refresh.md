@@ -5,5 +5,5 @@ void Refresh( ulong steamid )
 ```
 ## Summary
 ```
-No documentation available
+Retrieve the stats for this user
 ```

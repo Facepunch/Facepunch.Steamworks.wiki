@@ -5,5 +5,5 @@ void Handle( byte[] data, int size, uint address, UInt16 port )
 ```
 ## Summary
 ```
-No documentation available
+We have received a server query on our game port. Pass it to Steam to handle.
 ```
