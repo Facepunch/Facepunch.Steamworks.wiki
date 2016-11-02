@@ -5,5 +5,5 @@ uint AppId
 ```
 ## Summary
 ```
-Current running program's AppId
+No documentation available
 ```

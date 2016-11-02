@@ -5,5 +5,5 @@ ulong SteamId
 ```
 ## Summary
 ```
-Current user's SteamId
+No documentation available
 ```
