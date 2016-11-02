@@ -1,8 +1,6 @@
 # Facepunch.Steamworks
 
 
-## SteamNative
-
 ## Facepunch.Steamworks
 * [[BaseSteamworks|Facepunch.Steamworks.BaseSteamworks]]
 * [[Inventory|Facepunch.Steamworks.Inventory]]
