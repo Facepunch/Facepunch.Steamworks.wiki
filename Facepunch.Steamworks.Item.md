@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[Item|Facepunch.Steamworks.Item.Item.1]]( **ulong** Id, **Workshop** workshop )
+
 ### Methods
 * **void** [[Download|Facepunch.Steamworks.Item.Download]]( **bool** highPriority )
 * **Editor** [[Edit|Facepunch.Steamworks.Item.Edit]](  )

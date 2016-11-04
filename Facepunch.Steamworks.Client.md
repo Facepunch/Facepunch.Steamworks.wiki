@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[Client|Facepunch.Steamworks.Client.Client.1]]( **uint** appId )
+
 ### Methods
 * **void** [[Dispose|Facepunch.Steamworks.Client.Dispose]](  )
 * **void** [[Update|Facepunch.Steamworks.Client.Update]](  )

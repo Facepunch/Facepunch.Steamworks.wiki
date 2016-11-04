@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[ServerList|Facepunch.Steamworks.ServerList.ServerList.1]](  )
+
 ### Methods
 * **void** [[AddToFavourite|Facepunch.Steamworks.ServerList.AddToFavourite]]( **Server** server )
 * **void** [[AddToHistory|Facepunch.Steamworks.ServerList.AddToHistory]]( **Server** server )

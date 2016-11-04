@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[Editor|Facepunch.Steamworks.Editor.Editor.1]](  )
+
 ### Methods
 * **void** [[Delete|Facepunch.Steamworks.Editor.Delete]](  )
 * **void** [[Publish|Facepunch.Steamworks.Editor.Publish]](  )

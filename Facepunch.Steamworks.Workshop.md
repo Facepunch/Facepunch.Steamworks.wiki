@@ -14,6 +14,7 @@ Allows you to interact with Steam's UGC stuff (User Generated Content).
             Generally there's no need to compress and decompress your uploads, so you should
             usually be able to use the content straight from the destination folder.
 ```
+
 ### Methods
 * **Editor** [[CreateItem|Facepunch.Steamworks.Workshop.CreateItem]]( **ItemType** type )
 * **Query** [[CreateQuery|Facepunch.Steamworks.Workshop.CreateQuery]](  )

@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[Query|Facepunch.Steamworks.Query.Query.1]](  )
+
 ### Methods
 * **void** [[Block|Facepunch.Steamworks.Query.Block]](  )
 * **void** [[Dispose|Facepunch.Steamworks.Query.Dispose]](  )

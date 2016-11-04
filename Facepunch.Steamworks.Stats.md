@@ -4,6 +4,7 @@
 ```
 No documentation available
 ```
+
 ### Methods
 * **float** [[GetFloat|Facepunch.Steamworks.Stats.GetFloat]]( **string** name )
 * **double** [[GetGlobalFloat|Facepunch.Steamworks.Stats.GetGlobalFloat]]( **string** name )

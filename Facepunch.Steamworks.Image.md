@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[Image|Facepunch.Steamworks.Image.Image.1]](  )
+
 ### Methods
 * **Color** [[GetPixel|Facepunch.Steamworks.Image.GetPixel]]( **int** x, **int** y )
 

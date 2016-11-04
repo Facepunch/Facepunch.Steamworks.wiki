@@ -4,6 +4,10 @@
 ```
 Implements shared functionality between Steamworks.Client and Steamworks.Server
 ```
+
+### Constructors
+* [[BaseSteamworks|Facepunch.Steamworks.BaseSteamworks.BaseSteamworks.1]](  )
+
 ### Methods
 * **void** [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
 * **void** [[Update|Facepunch.Steamworks.BaseSteamworks.Update]](  )

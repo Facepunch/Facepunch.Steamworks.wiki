@@ -4,6 +4,7 @@
 ```
 No documentation available
 ```
+
 ### Methods
 * **SteamFriend** [[Get|Facepunch.Steamworks.Friends.Get]]( **ulong** steamid )
 * **Image** [[GetAvatar|Facepunch.Steamworks.Friends.GetAvatar]]( **AvatarSize** size, **ulong** steamid )

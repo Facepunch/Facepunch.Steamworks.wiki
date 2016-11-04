@@ -4,6 +4,7 @@
 ```
 No documentation available
 ```
+
 ### Methods
 * **Definition** [[CreateDefinition|Facepunch.Steamworks.Inventory.CreateDefinition]]( **int** id )
 * **Result** [[Deserialize|Facepunch.Steamworks.Inventory.Deserialize]]( **byte[]** data, **int** dataLength )

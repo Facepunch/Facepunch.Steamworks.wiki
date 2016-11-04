@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[SteamFriend|Facepunch.Steamworks.SteamFriend.SteamFriend.1]](  )
+
 ### Methods
 * **void** [[Refresh|Facepunch.Steamworks.SteamFriend.Refresh]](  )
 

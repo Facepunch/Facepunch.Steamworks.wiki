@@ -4,6 +4,7 @@
 ```
 No documentation available
 ```
+
 ### Methods
 * **void** [[Dispose|Facepunch.Steamworks.Request.Dispose]](  )
 

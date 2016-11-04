@@ -4,6 +4,10 @@
 ```
 No documentation available
 ```
+
+### Constructors
+* [[Filter|Facepunch.Steamworks.Filter.Filter.1]](  )
+
 ### Methods
 * **void** [[Add|Facepunch.Steamworks.Filter.Add]]( **string** k, **string** v )
 
