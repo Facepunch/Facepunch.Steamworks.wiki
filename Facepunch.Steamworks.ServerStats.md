@@ -3,7 +3,7 @@
 ### Summary
 ```
 Allows getting and setting stats on users from the gameserver. These stats
-            should have been set up on the Steamworks website for your app.
+should have been set up on the Steamworks website for your app.
 ```
 
 ### Methods

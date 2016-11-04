@@ -3,8 +3,7 @@
 ### Summary
 ```
 Initialize this class for Game Servers.
-            
-            Game servers offer a limited amount of Steam functionality - and don't require the Steam client.
+Game servers offer a limited amount of Steam functionality - and don't require the Steam client.
 ```
 
 ### Constructors
@@ -20,6 +19,7 @@ Initialize this class for Game Servers.
 
 ### Properties
 * **uint** [[AppId|Facepunch.Steamworks.Server.AppId]]
+* **ServerAuth** [[Auth|Facepunch.Steamworks.Server.Auth]]
 * **int** [[BotCount|Facepunch.Steamworks.Server.BotCount]]
 * **string** [[GameDescription|Facepunch.Steamworks.Server.GameDescription]]
 * **string** [[GameTags|Facepunch.Steamworks.Server.GameTags]]
@@ -33,12 +33,9 @@ Initialize this class for Game Servers.
 * **bool** [[Passworded|Facepunch.Steamworks.Server.Passworded]]
 * **string** [[Product|Facepunch.Steamworks.Server.Product]]
 * **IPAddress** [[PublicIp|Facepunch.Steamworks.Server.PublicIp]]
+* **ServerQuery** [[Query|Facepunch.Steamworks.Server.Query]]
 * **string** [[ServerName|Facepunch.Steamworks.Server.ServerName]]
-* **ulong** [[SteamId|Facepunch.Steamworks.Server.SteamId]]
-* **string** [[Username|Facepunch.Steamworks.Server.Username]]
+* **ServerStats** [[Stats|Facepunch.Steamworks.Server.Stats]]
 * **Workshop** [[Workshop|Facepunch.Steamworks.Server.Workshop]]
 
 ### Fields
-* **ServerQuery** [[Query|Facepunch.Steamworks.Server.Query]]
-* **ServerStats** [[Stats|Facepunch.Steamworks.Server.Stats]]
-* **ServerAuth** [[Auth|Facepunch.Steamworks.Server.Auth]]
