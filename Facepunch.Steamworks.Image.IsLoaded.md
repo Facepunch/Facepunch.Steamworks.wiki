@@ -4,6 +4,4 @@
 bool IsLoaded
 ```
 ## Summary
-```
 No documentation available
-```

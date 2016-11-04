@@ -4,6 +4,4 @@
 void UpdateStats(  )
 ```
 ## Summary
-```
 No documentation available
-```

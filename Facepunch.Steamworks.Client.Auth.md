@@ -4,6 +4,4 @@
 Auth Auth
 ```
 ## Summary
-```
 No documentation available
-```

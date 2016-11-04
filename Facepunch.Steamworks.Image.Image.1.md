@@ -4,6 +4,4 @@
 Image(  )
 ```
 ## Summary
-```
 No documentation available
-```

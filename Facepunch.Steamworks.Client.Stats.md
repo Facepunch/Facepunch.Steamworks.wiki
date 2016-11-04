@@ -4,6 +4,4 @@
 Stats Stats
 ```
 ## Summary
-```
 No documentation available
-```

@@ -4,6 +4,4 @@
 ServerStats Stats
 ```
 ## Summary
-```
 No documentation available
-```

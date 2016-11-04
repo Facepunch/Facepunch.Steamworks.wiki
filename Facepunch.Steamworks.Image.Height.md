@@ -4,6 +4,4 @@
 int Height
 ```
 ## Summary
-```
 No documentation available
-```

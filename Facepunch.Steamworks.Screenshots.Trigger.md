@@ -4,6 +4,4 @@
 void Trigger(  )
 ```
 ## Summary
-```
 No documentation available
-```

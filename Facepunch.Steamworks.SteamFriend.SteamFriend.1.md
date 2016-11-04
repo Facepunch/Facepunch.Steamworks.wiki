@@ -4,6 +4,4 @@
 SteamFriend(  )
 ```
 ## Summary
-```
 No documentation available
-```

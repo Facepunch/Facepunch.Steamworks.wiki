@@ -4,6 +4,4 @@
 ServerAuth Auth
 ```
 ## Summary
-```
 No documentation available
-```

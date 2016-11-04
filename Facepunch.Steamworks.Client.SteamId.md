@@ -4,6 +4,4 @@
 ulong SteamId
 ```
 ## Summary
-```
 Current user's SteamId
-```

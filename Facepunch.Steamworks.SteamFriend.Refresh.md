@@ -4,6 +4,4 @@
 void Refresh(  )
 ```
 ## Summary
-```
 No documentation available
-```

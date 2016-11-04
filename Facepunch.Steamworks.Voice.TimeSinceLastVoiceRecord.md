@@ -4,6 +4,4 @@
 TimeSpan TimeSinceLastVoiceRecord
 ```
 ## Summary
-```
 No documentation available
-```

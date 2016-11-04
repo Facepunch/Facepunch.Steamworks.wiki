@@ -4,6 +4,4 @@
 int Width
 ```
 ## Summary
-```
 No documentation available
-```

@@ -4,6 +4,4 @@
 Auth(  )
 ```
 ## Summary
-```
 No documentation available
-```

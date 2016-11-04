@@ -4,6 +4,4 @@
 string Name
 ```
 ## Summary
-```
 Their current display name
-```

@@ -4,6 +4,4 @@
 Friends Friends
 ```
 ## Summary
-```
 No documentation available
-```

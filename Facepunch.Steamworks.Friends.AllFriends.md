@@ -4,6 +4,4 @@
 IEnumerable\<SteamFriend\> AllFriends
 ```
 ## Summary
-```
 No documentation available
-```

@@ -4,6 +4,4 @@
 Client( uint appId )
 ```
 ## Summary
-```
 No documentation available
-```
