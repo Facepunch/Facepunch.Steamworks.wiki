@@ -5,5 +5,5 @@ bool Passworded
 ```
 ## Summary
 ```
-No documentation available
+Set whether the server should report itself as passworded
 ```

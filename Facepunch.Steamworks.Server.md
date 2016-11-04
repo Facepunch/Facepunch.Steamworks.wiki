@@ -8,34 +8,37 @@ Initialize this class for Game Servers.
 ```
 
 ### Constructors
-* [[Server|Facepunch.Steamworks.Server.Server.1]](  )
+* [[Server|Facepunch.Steamworks.Server.Server.1]]( **uint** appId, **uint** IpAddress, **UInt16** GamePort, **UInt16** QueryPort, **bool** Secure, **string** VersionString )
+* [[Server|Facepunch.Steamworks.Server.Server.2]]( **uint** appId, **uint** IpAddress, **UInt16** GamePort, **bool** Secure, **string** VersionString )
 
 ### Methods
-* **void** [[FetchRules|Facepunch.Steamworks.Server.FetchRules]](  )
+* **void** [[Dispose|Facepunch.Steamworks.Server.Dispose]](  )
+* **void** [[LogOnAnonymous|Facepunch.Steamworks.Server.LogOnAnonymous]](  )
+* **void** [[SetKey|Facepunch.Steamworks.Server.SetKey]]( **string** Key, **string** Value )
+* **void** [[Update|Facepunch.Steamworks.Server.Update]](  )
+* **void** [[UpdatePlayer|Facepunch.Steamworks.Server.UpdatePlayer]]( **ulong** steamid, **string** name, **int** score )
 
 ### Properties
-* **uint** [[Address|Facepunch.Steamworks.Server.Address]]
-* **string** [[AddressString|Facepunch.Steamworks.Server.AddressString]]
 * **uint** [[AppId|Facepunch.Steamworks.Server.AppId]]
-* **int** [[BotPlayers|Facepunch.Steamworks.Server.BotPlayers]]
-* **string** [[ConnectionAddress|Facepunch.Steamworks.Server.ConnectionAddress]]
-* **int** [[ConnectionPort|Facepunch.Steamworks.Server.ConnectionPort]]
-* **string** [[Description|Facepunch.Steamworks.Server.Description]]
-* **string** [[GameDir|Facepunch.Steamworks.Server.GameDir]]
-* **bool** [[HasRules|Facepunch.Steamworks.Server.HasRules]]
-* **uint** [[LastTimePlayed|Facepunch.Steamworks.Server.LastTimePlayed]]
-* **string** [[Map|Facepunch.Steamworks.Server.Map]]
+* **int** [[BotCount|Facepunch.Steamworks.Server.BotCount]]
+* **string** [[GameDescription|Facepunch.Steamworks.Server.GameDescription]]
+* **string** [[GameTags|Facepunch.Steamworks.Server.GameTags]]
+* **Inventory** [[Inventory|Facepunch.Steamworks.Server.Inventory]]
+* **bool** [[IsValid|Facepunch.Steamworks.Server.IsValid]]
+* **bool** [[LoggedOn|Facepunch.Steamworks.Server.LoggedOn]]
+* **string** [[MapName|Facepunch.Steamworks.Server.MapName]]
 * **int** [[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]
-* **string** [[Name|Facepunch.Steamworks.Server.Name]]
+* **string** [[ModDir|Facepunch.Steamworks.Server.ModDir]]
+* **Networking** [[Networking|Facepunch.Steamworks.Server.Networking]]
 * **bool** [[Passworded|Facepunch.Steamworks.Server.Passworded]]
-* **int** [[Ping|Facepunch.Steamworks.Server.Ping]]
-* **int** [[Players|Facepunch.Steamworks.Server.Players]]
-* **int** [[QueryPort|Facepunch.Steamworks.Server.QueryPort]]
-* **bool** [[Secure|Facepunch.Steamworks.Server.Secure]]
+* **string** [[Product|Facepunch.Steamworks.Server.Product]]
+* **IPAddress** [[PublicIp|Facepunch.Steamworks.Server.PublicIp]]
+* **string** [[ServerName|Facepunch.Steamworks.Server.ServerName]]
 * **ulong** [[SteamId|Facepunch.Steamworks.Server.SteamId]]
-* **String[]** [[Tags|Facepunch.Steamworks.Server.Tags]]
-* **int** [[Version|Facepunch.Steamworks.Server.Version]]
+* **string** [[Username|Facepunch.Steamworks.Server.Username]]
+* **Workshop** [[Workshop|Facepunch.Steamworks.Server.Workshop]]
 
 ### Fields
-* **Action\<bool\>** [[OnReceivedRules|Facepunch.Steamworks.Server.OnReceivedRules]]
-* **Dictionary\<string, string\>** [[Rules|Facepunch.Steamworks.Server.Rules]]
+* **ServerQuery** [[Query|Facepunch.Steamworks.Server.Query]]
+* **ServerStats** [[Stats|Facepunch.Steamworks.Server.Stats]]
+* **ServerAuth** [[Auth|Facepunch.Steamworks.Server.Auth]]

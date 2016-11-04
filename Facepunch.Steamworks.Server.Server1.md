@@ -1,9 +1,9 @@
 # Server1
 ## Constructor
 ```
-Server(  )
+Server( uint appId, uint IpAddress, UInt16 GamePort, UInt16 QueryPort, bool Secure, string VersionString )
 ```
 ## Summary
 ```
-No documentation available
+Initialize a Steam Server instance
 ```
