@@ -5,7 +5,7 @@
 No documentation available
 ```
 ### Methods
-* **bool** [[Block|Facepunch.Steamworks.Result.Block]]( **Single** maxWait )
+* **bool** [[Block|Facepunch.Steamworks.Result.Block]]( **float** maxWait )
 * **void** [[Dispose|Facepunch.Steamworks.Result.Dispose]](  )
 
 ### Properties

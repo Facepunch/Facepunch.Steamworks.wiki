@@ -1,7 +1,7 @@
 # GetGlobalFloat
 ## Method
 ```
-Double GetGlobalFloat( string name )
+double GetGlobalFloat( string name )
 ```
 ## Summary
 ```

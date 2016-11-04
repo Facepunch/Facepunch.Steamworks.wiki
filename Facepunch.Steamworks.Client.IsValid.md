@@ -5,5 +5,6 @@ bool IsValid
 ```
 ## Summary
 ```
-No documentation available
+Returns true if this instance has initialized properly.
+            If this returns false you should Dispose and throw an error.
 ```

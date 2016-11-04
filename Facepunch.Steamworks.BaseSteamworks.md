@@ -2,12 +2,12 @@
 
 ### Summary
 ```
-No documentation available
+Implements shared functionality between Steamworks.Client and Steamworks.Server
 ```
 ### Methods
 * **void** [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
-* **void** [[SetupCommonInterfaces|Facepunch.Steamworks.BaseSteamworks.SetupCommonInterfaces]](  )
 * **void** [[Update|Facepunch.Steamworks.BaseSteamworks.Update]](  )
+* **void** [[UpdateWhile|Facepunch.Steamworks.BaseSteamworks.UpdateWhile]]( **Func\<bool\>** func )
 
 ### Properties
 * **uint** [[AppId|Facepunch.Steamworks.BaseSteamworks.AppId]]
@@ -17,5 +17,3 @@ No documentation available
 * **Workshop** [[Workshop|Facepunch.Steamworks.BaseSteamworks.Workshop]]
 
 ### Fields
-* **Action\<MessageType, string\>** [[OnMessage|Facepunch.Steamworks.BaseSteamworks.OnMessage]]
-* **Action** [[OnUpdate|Facepunch.Steamworks.BaseSteamworks.OnUpdate]]

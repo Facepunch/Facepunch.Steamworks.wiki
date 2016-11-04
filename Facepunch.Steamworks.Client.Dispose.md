@@ -5,5 +5,5 @@ void Dispose(  )
 ```
 ## Summary
 ```
-No documentation available
+Call when finished to shut down the Steam client.
 ```

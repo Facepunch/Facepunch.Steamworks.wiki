@@ -2,7 +2,7 @@
 
 ### Summary
 ```
-No documentation available
+If you're manually processing the server queries, you should use this class.
 ```
 ### Methods
 * **bool** [[GetOutgoingPacket|Facepunch.Steamworks.ServerQuery.GetOutgoingPacket]]( **Packet&** packet )

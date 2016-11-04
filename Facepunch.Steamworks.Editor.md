@@ -18,7 +18,7 @@ No documentation available
 * **ulong** [[Id|Facepunch.Steamworks.Editor.Id]]
 * **bool** [[NeedToAgreeToWorkshopLegal|Facepunch.Steamworks.Editor.NeedToAgreeToWorkshopLegal]]
 * **string** [[PreviewImage|Facepunch.Steamworks.Editor.PreviewImage]]
-* **Double** [[Progress|Facepunch.Steamworks.Editor.Progress]]
+* **double** [[Progress|Facepunch.Steamworks.Editor.Progress]]
 * **bool** [[Publishing|Facepunch.Steamworks.Editor.Publishing]]
 * **List\<string\>** [[Tags|Facepunch.Steamworks.Editor.Tags]]
 * **string** [[Title|Facepunch.Steamworks.Editor.Title]]

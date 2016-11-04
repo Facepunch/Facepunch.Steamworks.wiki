@@ -5,5 +5,5 @@ void LogOnAnonymous(  )
 ```
 ## Summary
 ```
-Log onto Steam anonymously
+Log onto Steam anonymously.
 ```

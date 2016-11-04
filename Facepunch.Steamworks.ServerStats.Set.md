@@ -1,9 +1,10 @@
 # Set
 ## Method
 ```
-bool Set( ulong steamid, string name, Single stat )
+bool Set( ulong steamid, string name, float stat )
 ```
 ## Summary
 ```
-Set the named statistic for this user
+Set the named stat for this user. Setting stats should follow the rules
+            you defined in Steamworks.
 ```

@@ -1,9 +1,9 @@
 # Refresh
 ## Method
 ```
-void Refresh( ulong steamid )
+void Refresh( ulong steamid, Action\<bool\> Callback )
 ```
 ## Summary
 ```
-Retrieve the stats for this user
+No documentation available
 ```

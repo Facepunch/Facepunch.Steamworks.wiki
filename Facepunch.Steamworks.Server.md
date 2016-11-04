@@ -2,7 +2,9 @@
 
 ### Summary
 ```
-No documentation available
+Initialize this class for Game Servers.
+            
+            Game servers offer a limited amount of Steam functionality - and don't require the Steam client.
 ```
 ### Methods
 * **void** [[FetchRules|Facepunch.Steamworks.Server.FetchRules]](  )

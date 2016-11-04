@@ -10,7 +10,7 @@ No documentation available
 * **void** [[Dispose|Facepunch.Steamworks.Inventory.Dispose]](  )
 * **Definition** [[FindDefinition|Facepunch.Steamworks.Inventory.FindDefinition]]( **int** DefinitionId )
 * **void** [[PlaytimeHeartbeat|Facepunch.Steamworks.Inventory.PlaytimeHeartbeat]](  )
-* **Single** [[PriceCategoryToFloat|Facepunch.Steamworks.Inventory.PriceCategoryToFloat]]( **string** price )
+* **float** [[PriceCategoryToFloat|Facepunch.Steamworks.Inventory.PriceCategoryToFloat]]( **string** price )
 * **void** [[Refresh|Facepunch.Steamworks.Inventory.Refresh]](  )
 
 ### Properties

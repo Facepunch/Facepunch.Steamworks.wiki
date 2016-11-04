@@ -27,5 +27,3 @@ No documentation available
 * **Workshop** [[Workshop|Facepunch.Steamworks.Client.Workshop]]
 
 ### Fields
-* **Action\<MessageType, string\>** [[OnMessage|Facepunch.Steamworks.Client.OnMessage]]
-* **Action** [[OnUpdate|Facepunch.Steamworks.Client.OnUpdate]]

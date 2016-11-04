@@ -1,7 +1,7 @@
 # Score
 ## Property
 ```
-Single Score
+float Score
 ```
 ## Summary
 ```

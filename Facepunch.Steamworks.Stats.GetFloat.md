@@ -1,7 +1,7 @@
 # GetFloat
 ## Method
 ```
-Single GetFloat( string name )
+float GetFloat( string name )
 ```
 ## Summary
 ```

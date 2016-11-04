@@ -1,7 +1,7 @@
 # PriceCategoryToFloat
 ## Method
 ```
-Single PriceCategoryToFloat( string price )
+float PriceCategoryToFloat( string price )
 ```
 ## Summary
 ```

@@ -1,7 +1,7 @@
 # Progress
 ## Property
 ```
-Double Progress
+double Progress
 ```
 ## Summary
 ```

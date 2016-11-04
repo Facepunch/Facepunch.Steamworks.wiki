@@ -1,7 +1,7 @@
 # Block
 ## Method
 ```
-bool Block( Single maxWait )
+bool Block( float maxWait )
 ```
 ## Summary
 ```

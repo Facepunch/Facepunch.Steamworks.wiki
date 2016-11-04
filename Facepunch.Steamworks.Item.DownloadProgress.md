@@ -1,7 +1,7 @@
 # DownloadProgress
 ## Property
 ```
-Double DownloadProgress
+double DownloadProgress
 ```
 ## Summary
 ```
