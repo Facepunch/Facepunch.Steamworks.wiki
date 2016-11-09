@@ -5,7 +5,7 @@ Handles most interactions with people in Steam, not just friends as the name wou
 
 
 ### Example
-```
+```csharp
 foreach ( var friend in client.Friends.AllFriends )
 {
     Console.WriteLine( $"{friend.Id}: {friend.Name}" );
