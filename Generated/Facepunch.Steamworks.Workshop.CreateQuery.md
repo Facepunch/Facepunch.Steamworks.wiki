@@ -1,8 +1,7 @@
 # CreateQuery
 ## Method
-```
 Query CreateQuery(  )
-```
+
 ## Summary
 Creates a query object, which is used to get a list of items.
 This could be a list of the most popular items, or a search,

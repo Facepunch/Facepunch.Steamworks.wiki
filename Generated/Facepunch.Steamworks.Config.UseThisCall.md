@@ -1,8 +1,7 @@
 # UseThisCall
 ## Property
-```
 bool UseThisCall
-```
+
 ## Summary
 Some platforms allow/need CallingConvention.ThisCall. If you're crashing with argument null
 errors on certain platforms, try flipping this to true.
