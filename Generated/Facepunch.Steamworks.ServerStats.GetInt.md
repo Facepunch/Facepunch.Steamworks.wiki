@@ -1,6 +1,6 @@
 # GetInt
 ## Method
-[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[GetInt|Facepunch.Steamworks.ServerStats.GetInt]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] steamid, [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] name, [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] defaultValue )
+public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[GetInt|Facepunch.Steamworks.ServerStats.GetInt]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] steamid, [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] name, [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] defaultValue );
 
 ## Summary
 Get the named stat for this user. If getting the stat failed, will return

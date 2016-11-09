@@ -1,6 +1,6 @@
 # CreateQuery
 ## Method
-[[Query|Facepunch.Steamworks.Workshop.Query]] **[[CreateQuery|Facepunch.Steamworks.Workshop.CreateQuery]]**(  )
+public [[Query|Facepunch.Steamworks.Workshop.Query]] **[[CreateQuery|Facepunch.Steamworks.Workshop.CreateQuery]]**(  );
 
 ## Summary
 Creates a query object, which is used to get a list of items.

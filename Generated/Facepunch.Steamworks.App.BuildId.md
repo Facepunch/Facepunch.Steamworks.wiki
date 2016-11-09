@@ -1,6 +1,6 @@
 # BuildId
 ## Property
-[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[BuildId|Facepunch.Steamworks.App.BuildId]]**
+public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[BuildId|Facepunch.Steamworks.App.BuildId]]** { get; set; }
 
 ## Summary
 Returns the current BuildId of the game.

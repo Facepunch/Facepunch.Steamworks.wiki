@@ -1,6 +1,6 @@
 # MaxPlayers
 ## Property
-[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]**
+public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[MaxPlayers|Facepunch.Steamworks.Server.MaxPlayers]]** { get; set; }
 
 ## Summary
 Gets or sets the current MaxPlayers.

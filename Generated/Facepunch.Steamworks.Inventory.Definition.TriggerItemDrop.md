@@ -1,6 +1,6 @@
 # TriggerItemDrop
 ## Method
-[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[TriggerItemDrop|Facepunch.Steamworks.Inventory.Definition.TriggerItemDrop]]**(  )
+public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[TriggerItemDrop|Facepunch.Steamworks.Inventory.Definition.TriggerItemDrop]]**(  );
 
 ## Summary
 Trigger an item drop. Call this when it's a good time to award

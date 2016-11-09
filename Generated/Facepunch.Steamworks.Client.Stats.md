@@ -1,6 +1,6 @@
 # Stats
 ## Property
-[[Stats|Facepunch.Steamworks.Stats]] **[[Stats|Facepunch.Steamworks.Client.Stats]]**
+public [[Stats|Facepunch.Steamworks.Stats]] **[[Stats|Facepunch.Steamworks.Client.Stats]]** { get; set; }
 
 ## Summary
 No documentation available

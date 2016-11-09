@@ -1,6 +1,6 @@
 # GetItem
 ## Method
-[[Item|Facepunch.Steamworks.Workshop.Item]] **[[GetItem|Facepunch.Steamworks.Workshop.GetItem]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] itemid )
+public [[Item|Facepunch.Steamworks.Workshop.Item]] **[[GetItem|Facepunch.Steamworks.Workshop.GetItem]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] itemid );
 
 ## Summary
 Gets an Item object for a specific item. This doesn't currently

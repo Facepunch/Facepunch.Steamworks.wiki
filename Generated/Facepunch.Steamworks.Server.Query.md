@@ -1,6 +1,6 @@
 # Query
 ## Property
-[[ServerQuery|Facepunch.Steamworks.ServerQuery]] **[[Query|Facepunch.Steamworks.Server.Query]]**
+public [[ServerQuery|Facepunch.Steamworks.ServerQuery]] **[[Query|Facepunch.Steamworks.Server.Query]]** { get; set; }
 
 ## Summary
 No documentation available

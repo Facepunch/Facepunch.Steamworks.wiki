@@ -1,6 +1,6 @@
 # Editor.1
 ## Constructor
-**[[Editor|Facepunch.Steamworks.Workshop.Editor.Editor.1]]**(  )
+public **[[Editor|Facepunch.Steamworks.Workshop.Editor.Editor.1]]**(  );
 
 ## Summary
 No documentation available

@@ -1,6 +1,6 @@
 # RequireAllTags
 ## Property
-[[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireAllTags|Facepunch.Steamworks.Workshop.Query.RequireAllTags]]**
+public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireAllTags|Facepunch.Steamworks.Workshop.Query.RequireAllTags]]** { get; set; }
 
 ## Summary
 If true, return items that have all RequireTags

@@ -2,27 +2,27 @@
 
 
 ### Constructors
-* **[[Query|Facepunch.Steamworks.Workshop.Query.Query.1]]**(  )
+* public **[[Query|Facepunch.Steamworks.Workshop.Query.Query.1]]**(  );
 
 ### Methods
-* [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Block|Facepunch.Steamworks.Workshop.Query.Block]]**(  )
-* [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Dispose|Facepunch.Steamworks.Workshop.Query.Dispose]]**(  )
-* [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Run|Facepunch.Steamworks.Workshop.Query.Run]]**(  )
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Block|Facepunch.Steamworks.Workshop.Query.Block]]**(  );
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Dispose|Facepunch.Steamworks.Workshop.Query.Dispose]]**(  );
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Run|Facepunch.Steamworks.Workshop.Query.Run]]**(  );
 
 ### Properties
-* [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[AppId|Facepunch.Steamworks.Workshop.Query.AppId]]**
-* [[List&lt;string&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[ExcludeTags|Facepunch.Steamworks.Workshop.Query.ExcludeTags]]**
-* [[List&lt;ulong&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[FileId|Facepunch.Steamworks.Workshop.Query.FileId]]**
-* [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[IsRunning|Facepunch.Steamworks.Workshop.Query.IsRunning]]**
-* [[Item[]|Facepunch.Steamworks.Workshop.Item]] **[[Items|Facepunch.Steamworks.Workshop.Query.Items]]**
-* [[Order|Facepunch.Steamworks.Workshop.Order]] **[[Order|Facepunch.Steamworks.Workshop.Query.Order]]**
-* [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Page|Facepunch.Steamworks.Workshop.Query.Page]]**
-* [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[PerPage|Facepunch.Steamworks.Workshop.Query.PerPage]]**
-* [[QueryType|Facepunch.Steamworks.Workshop.QueryType]] **[[QueryType|Facepunch.Steamworks.Workshop.Query.QueryType]]**
-* [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireAllTags|Facepunch.Steamworks.Workshop.Query.RequireAllTags]]**
-* [[List&lt;string&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireTags|Facepunch.Steamworks.Workshop.Query.RequireTags]]**
-* [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[SearchText|Facepunch.Steamworks.Workshop.Query.SearchText]]**
-* [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[TotalResults|Facepunch.Steamworks.Workshop.Query.TotalResults]]**
-* [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[UploaderAppId|Facepunch.Steamworks.Workshop.Query.UploaderAppId]]**
-* [[Nullable&lt;ulong&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[UserId|Facepunch.Steamworks.Workshop.Query.UserId]]**
-* [[UserQueryType|Facepunch.Steamworks.Workshop.UserQueryType]] **[[UserQueryType|Facepunch.Steamworks.Workshop.Query.UserQueryType]]**
+* public [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[AppId|Facepunch.Steamworks.Workshop.Query.AppId]]** { get; set; }
+* public [[List&lt;string&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[ExcludeTags|Facepunch.Steamworks.Workshop.Query.ExcludeTags]]** { get; set; }
+* public [[List&lt;ulong&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[FileId|Facepunch.Steamworks.Workshop.Query.FileId]]** { get; set; }
+* public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[IsRunning|Facepunch.Steamworks.Workshop.Query.IsRunning]]** { get; set; }
+* public [[Item[]|Facepunch.Steamworks.Workshop.Item]] **[[Items|Facepunch.Steamworks.Workshop.Query.Items]]** { get; set; }
+* public [[Order|Facepunch.Steamworks.Workshop.Order]] **[[Order|Facepunch.Steamworks.Workshop.Query.Order]]** { get; set; }
+* public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Page|Facepunch.Steamworks.Workshop.Query.Page]]** { get; set; }
+* public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[PerPage|Facepunch.Steamworks.Workshop.Query.PerPage]]** { get; set; }
+* public [[QueryType|Facepunch.Steamworks.Workshop.QueryType]] **[[QueryType|Facepunch.Steamworks.Workshop.Query.QueryType]]** { get; set; }
+* public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireAllTags|Facepunch.Steamworks.Workshop.Query.RequireAllTags]]** { get; set; }
+* public [[List&lt;string&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireTags|Facepunch.Steamworks.Workshop.Query.RequireTags]]** { get; set; }
+* public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[SearchText|Facepunch.Steamworks.Workshop.Query.SearchText]]** { get; set; }
+* public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[TotalResults|Facepunch.Steamworks.Workshop.Query.TotalResults]]** { get; set; }
+* public [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[UploaderAppId|Facepunch.Steamworks.Workshop.Query.UploaderAppId]]** { get; set; }
+* public [[Nullable&lt;ulong&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[UserId|Facepunch.Steamworks.Workshop.Query.UserId]]** { get; set; }
+* public [[UserQueryType|Facepunch.Steamworks.Workshop.UserQueryType]] **[[UserQueryType|Facepunch.Steamworks.Workshop.Query.UserQueryType]]** { get; set; }

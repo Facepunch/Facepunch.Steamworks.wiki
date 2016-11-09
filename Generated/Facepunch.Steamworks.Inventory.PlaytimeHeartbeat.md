@@ -1,6 +1,6 @@
 # PlaytimeHeartbeat
 ## Method
-[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[PlaytimeHeartbeat|Facepunch.Steamworks.Inventory.PlaytimeHeartbeat]]**(  )
+public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[PlaytimeHeartbeat|Facepunch.Steamworks.Inventory.PlaytimeHeartbeat]]**(  );
 
 ## Summary
 Call this at least every two minutes, every frame doesn't hurt.

@@ -1,6 +1,6 @@
 # Description
 ## Property
-[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Description|Facepunch.Steamworks.Workshop.Item.Description]]**
+public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Description|Facepunch.Steamworks.Workshop.Item.Description]]** { get; set; }
 
 ## Summary
 No documentation available

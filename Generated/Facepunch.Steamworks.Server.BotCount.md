@@ -1,6 +1,6 @@
 # BotCount
 ## Property
-[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[BotCount|Facepunch.Steamworks.Server.BotCount]]**
+public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[BotCount|Facepunch.Steamworks.Server.BotCount]]** { get; set; }
 
 ## Summary
 Gets or sets the current BotCount.

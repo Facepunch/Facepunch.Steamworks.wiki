@@ -1,6 +1,6 @@
 # Favourites
 ## Method
-[[Request|Facepunch.Steamworks.ServerList.Request]] **[[Favourites|Facepunch.Steamworks.ServerList.Favourites]]**(  )
+public [[Request|Facepunch.Steamworks.ServerList.Request]] **[[Favourites|Facepunch.Steamworks.ServerList.Favourites]]**(  );
 
 ## Summary
 Favourite filters don't seem to work, so we don't bother.
