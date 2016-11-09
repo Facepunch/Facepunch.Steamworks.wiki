@@ -6,6 +6,7 @@ No documentation available
 ```
 
 ### Methods
+* **Result** [[CraftItem|Facepunch.Steamworks.Inventory.CraftItem]]( **Item[]** list, **Definition** target )
 * **Definition** [[CreateDefinition|Facepunch.Steamworks.Inventory.CreateDefinition]]( **int** id )
 * **Result** [[Deserialize|Facepunch.Steamworks.Inventory.Deserialize]]( **byte[]** data, **int** dataLength )
 * **void** [[Dispose|Facepunch.Steamworks.Inventory.Dispose]](  )

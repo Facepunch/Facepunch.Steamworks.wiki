@@ -1,4 +1,4 @@
-# Server.1
+# Server.2
 ## Constructor
 ```
 Server( uint appId, uint IpAddress, UInt16 GamePort, UInt16 QueryPort, bool Secure, string VersionString )

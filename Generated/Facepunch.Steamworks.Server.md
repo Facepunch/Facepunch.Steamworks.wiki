@@ -7,8 +7,9 @@ Game servers offer a limited amount of Steam functionality - and don't require t
 ```
 
 ### Constructors
-* [[Server|Facepunch.Steamworks.Server.Server.1]]( **uint** appId, **uint** IpAddress, **UInt16** GamePort, **UInt16** QueryPort, **bool** Secure, **string** VersionString )
-* [[Server|Facepunch.Steamworks.Server.Server.2]]( **uint** appId, **uint** IpAddress, **UInt16** GamePort, **bool** Secure, **string** VersionString )
+* [[Server|Facepunch.Steamworks.Server.Server.1]]( **uint** appId, **uint** IpAddress, **UInt16** SteamPort, **UInt16** GamePort, **UInt16** QueryPort, **bool** Secure, **string** VersionString )
+* [[Server|Facepunch.Steamworks.Server.Server.2]]( **uint** appId, **uint** IpAddress, **UInt16** GamePort, **UInt16** QueryPort, **bool** Secure, **string** VersionString )
+* [[Server|Facepunch.Steamworks.Server.Server.3]]( **uint** appId, **uint** IpAddress, **UInt16** GamePort, **bool** Secure, **string** VersionString )
 
 ### Methods
 * **void** [[Dispose|Facepunch.Steamworks.Server.Dispose]](  )
