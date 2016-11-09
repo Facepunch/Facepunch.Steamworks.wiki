@@ -6,9 +6,9 @@ No documentation available
 ```
 
 ### Methods
-* **float** [[GetFloat|Facepunch.Steamworks.Stats.GetFloat]]( **string** name )
-* **double** [[GetGlobalFloat|Facepunch.Steamworks.Stats.GetGlobalFloat]]( **string** name )
-* **Int64** [[GetGlobalInt|Facepunch.Steamworks.Stats.GetGlobalInt]]( **string** name )
-* **int** [[GetInt|Facepunch.Steamworks.Stats.GetInt]]( **string** name )
-* **void** [[UpdateGlobalStats|Facepunch.Steamworks.Stats.UpdateGlobalStats]]( **int** days )
-* **void** [[UpdateStats|Facepunch.Steamworks.Stats.UpdateStats]](  )
+* **[[float|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[GetFloat|Facepunch.Steamworks.Stats.GetFloat]]( **[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** name )
+* **[[double|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[GetGlobalFloat|Facepunch.Steamworks.Stats.GetGlobalFloat]]( **[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** name )
+* **[[Int64|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[GetGlobalInt|Facepunch.Steamworks.Stats.GetGlobalInt]]( **[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** name )
+* **[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[GetInt|Facepunch.Steamworks.Stats.GetInt]]( **[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** name )
+* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[UpdateGlobalStats|Facepunch.Steamworks.Stats.UpdateGlobalStats]]( **[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** days )
+* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[UpdateStats|Facepunch.Steamworks.Stats.UpdateStats]](  )

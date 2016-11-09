@@ -1,6 +1,6 @@
 # Refresh
 ## Method
-void Refresh( ulong steamid, Action\<bool\> Callback )
+**[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[Refresh|Facepunch.Steamworks.ServerStats.Refresh]]( **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** steamid, **[[Action\<bool\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** Callback )
 
 ## Summary
 Retrieve the stats for this user. If you pass a callback function in

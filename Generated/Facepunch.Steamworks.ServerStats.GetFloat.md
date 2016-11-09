@@ -1,6 +1,6 @@
 # GetFloat
 ## Method
-float GetFloat( ulong steamid, string name, float defaultValue )
+**[[float|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[GetFloat|Facepunch.Steamworks.ServerStats.GetFloat]]( **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** steamid, **[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** name, **[[float|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** defaultValue )
 
 ## Summary
 Get the named stat for this user. If getting the stat failed, will return

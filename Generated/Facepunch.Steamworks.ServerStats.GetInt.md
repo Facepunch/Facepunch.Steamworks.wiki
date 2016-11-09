@@ -1,6 +1,6 @@
 # GetInt
 ## Method
-int GetInt( ulong steamid, string name, int defaultValue )
+**[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[GetInt|Facepunch.Steamworks.ServerStats.GetInt]]( **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** steamid, **[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** name, **[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** defaultValue )
 
 ## Summary
 Get the named stat for this user. If getting the stat failed, will return

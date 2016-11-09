@@ -1,6 +1,6 @@
 # Workshop
 ## Property
-Workshop Workshop
+**[[Workshop|Facepunch.Steamworks.Workshop]]** [[Workshop|Facepunch.Steamworks.Server.Workshop]]
 
 ## Summary
 No documentation available

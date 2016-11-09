@@ -1,6 +1,6 @@
 # GameTags
 ## Property
-string GameTags
+**[[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[GameTags|Facepunch.Steamworks.Server.GameTags]]
 
 ## Summary
 Gets or sets the current GameTags. This is a comma seperated list of tags for this server.

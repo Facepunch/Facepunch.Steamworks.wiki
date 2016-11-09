@@ -9,4 +9,4 @@ No documentation available
 * [[Auth|Facepunch.Steamworks.Auth.Auth.1]](  )
 
 ### Methods
-* **Ticket** [[GetAuthSessionTicket|Facepunch.Steamworks.Auth.GetAuthSessionTicket]](  )
+* **[[Ticket|Facepunch.Steamworks.Auth+Ticket]]** [[GetAuthSessionTicket|Facepunch.Steamworks.Auth.GetAuthSessionTicket]](  )

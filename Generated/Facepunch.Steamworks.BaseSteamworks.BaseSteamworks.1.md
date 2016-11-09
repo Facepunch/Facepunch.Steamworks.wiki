@@ -1,6 +1,6 @@
 # BaseSteamworks.1
 ## Constructor
-BaseSteamworks(  )
+[[BaseSteamworks|Facepunch.Steamworks.BaseSteamworks.BaseSteamworks.1]](  )
 
 ## Summary
 No documentation available

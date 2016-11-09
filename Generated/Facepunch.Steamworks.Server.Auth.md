@@ -1,6 +1,6 @@
 # Auth
 ## Property
-ServerAuth Auth
+**[[ServerAuth|Facepunch.Steamworks.ServerAuth]]** [[Auth|Facepunch.Steamworks.Server.Auth]]
 
 ## Summary
 No documentation available

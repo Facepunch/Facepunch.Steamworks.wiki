@@ -1,6 +1,6 @@
 # UseThisCall
 ## Property
-bool UseThisCall
+**[[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[UseThisCall|Facepunch.Steamworks.Config.UseThisCall]]
 
 ## Summary
 Some platforms allow/need CallingConvention.ThisCall. If you're crashing with argument null

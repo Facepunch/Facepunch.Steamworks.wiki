@@ -1,6 +1,6 @@
 # Overlay.1
 ## Constructor
-Overlay(  )
+[[Overlay|Facepunch.Steamworks.Overlay.Overlay.1]](  )
 
 ## Summary
 No documentation available

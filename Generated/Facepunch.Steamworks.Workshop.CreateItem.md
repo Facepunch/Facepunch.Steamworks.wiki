@@ -1,6 +1,6 @@
 # CreateItem
 ## Method
-Editor CreateItem( ItemType type )
+**[[Editor|Facepunch.Steamworks.Workshop+Editor]]** [[CreateItem|Facepunch.Steamworks.Workshop.CreateItem]]( **[[ItemType|Facepunch.Steamworks.Workshop+ItemType]]** type )
 
 ## Summary
 Create a new Editor object with the intention of creating a new item.

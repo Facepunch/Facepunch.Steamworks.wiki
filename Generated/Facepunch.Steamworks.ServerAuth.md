@@ -6,8 +6,8 @@ No documentation available
 ```
 
 ### Methods
-* **void** [[EndSession|Facepunch.Steamworks.ServerAuth.EndSession]]( **ulong** steamid )
-* **bool** [[StartSession|Facepunch.Steamworks.ServerAuth.StartSession]]( **byte[]** data, **ulong** steamid )
+* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[EndSession|Facepunch.Steamworks.ServerAuth.EndSession]]( **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** steamid )
+* **[[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[StartSession|Facepunch.Steamworks.ServerAuth.StartSession]]( **[[byte[]|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** data, **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** steamid )
 
 ### Fields
-* **Action\<ulong, ulong, Status\>** [[OnAuthChange|Facepunch.Steamworks.ServerAuth.OnAuthChange]]
+* **[[Action\<ulong, ulong, Status\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnAuthChange|Facepunch.Steamworks.ServerAuth.OnAuthChange]]

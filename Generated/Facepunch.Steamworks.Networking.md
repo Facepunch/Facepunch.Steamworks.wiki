@@ -6,11 +6,11 @@ No documentation available
 ```
 
 ### Methods
-* **void** [[Dispose|Facepunch.Steamworks.Networking.Dispose]](  )
-* **bool** [[SendP2PPacket|Facepunch.Steamworks.Networking.SendP2PPacket]]( **ulong** steamid, **byte[]** data, **int** length, **SendType** eP2PSendType, **int** nChannel )
-* **void** [[SetListenChannel|Facepunch.Steamworks.Networking.SetListenChannel]]( **int** ChannelId, **bool** Listen )
+* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[Dispose|Facepunch.Steamworks.Networking.Dispose]](  )
+* **[[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[SendP2PPacket|Facepunch.Steamworks.Networking.SendP2PPacket]]( **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** steamid, **[[byte[]|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** data, **[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** length, **[[SendType|Facepunch.Steamworks.Networking+SendType]]** eP2PSendType, **[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** nChannel )
+* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[SetListenChannel|Facepunch.Steamworks.Networking.SetListenChannel]]( **[[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** ChannelId, **[[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** Listen )
 
 ### Fields
-* **Action\<ulong, MemoryStream, int\>** [[OnP2PData|Facepunch.Steamworks.Networking.OnP2PData]]
-* **Func\<ulong, bool\>** [[OnIncomingConnection|Facepunch.Steamworks.Networking.OnIncomingConnection]]
-* **Action\<ulong, SessionError\>** [[OnConnectionFailed|Facepunch.Steamworks.Networking.OnConnectionFailed]]
+* **[[Action\<ulong, MemoryStream, int\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnP2PData|Facepunch.Steamworks.Networking.OnP2PData]]
+* **[[Func\<ulong, bool\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnIncomingConnection|Facepunch.Steamworks.Networking.OnIncomingConnection]]
+* **[[Action\<ulong, SessionError\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnConnectionFailed|Facepunch.Steamworks.Networking.OnConnectionFailed]]

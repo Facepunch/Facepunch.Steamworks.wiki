@@ -1,6 +1,6 @@
 # PublicIp
 ## Property
-IPAddress PublicIp
+**[[IPAddress|System.Net.IPAddress]]** [[PublicIp|Facepunch.Steamworks.Server.PublicIp]]
 
 ## Summary
 To the best of its ability this tries to get the server's

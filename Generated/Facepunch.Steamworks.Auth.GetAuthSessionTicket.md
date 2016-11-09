@@ -1,6 +1,6 @@
 # GetAuthSessionTicket
 ## Method
-Ticket GetAuthSessionTicket(  )
+**[[Ticket|Facepunch.Steamworks.Auth+Ticket]]** [[GetAuthSessionTicket|Facepunch.Steamworks.Auth.GetAuthSessionTicket]](  )
 
 ## Summary
 Creates an auth ticket.

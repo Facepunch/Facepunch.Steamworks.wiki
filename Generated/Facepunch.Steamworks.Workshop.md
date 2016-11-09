@@ -13,8 +13,8 @@ usually be able to use the content straight from the destination folder.
 ```
 
 ### Methods
-* **Editor** [[CreateItem|Facepunch.Steamworks.Workshop.CreateItem]]( **ItemType** type )
-* **Query** [[CreateQuery|Facepunch.Steamworks.Workshop.CreateQuery]](  )
-* **void** [[Dispose|Facepunch.Steamworks.Workshop.Dispose]](  )
-* **Editor** [[EditItem|Facepunch.Steamworks.Workshop.EditItem]]( **ulong** itemId )
-* **Item** [[GetItem|Facepunch.Steamworks.Workshop.GetItem]]( **ulong** itemid )
+* **[[Editor|Facepunch.Steamworks.Workshop+Editor]]** [[CreateItem|Facepunch.Steamworks.Workshop.CreateItem]]( **[[ItemType|Facepunch.Steamworks.Workshop+ItemType]]** type )
+* **[[Query|Facepunch.Steamworks.Workshop+Query]]** [[CreateQuery|Facepunch.Steamworks.Workshop.CreateQuery]](  )
+* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[Dispose|Facepunch.Steamworks.Workshop.Dispose]](  )
+* **[[Editor|Facepunch.Steamworks.Workshop+Editor]]** [[EditItem|Facepunch.Steamworks.Workshop.EditItem]]( **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** itemId )
+* **[[Item|Facepunch.Steamworks.Workshop+Item]]** [[GetItem|Facepunch.Steamworks.Workshop.GetItem]]( **[[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** itemid )
