@@ -5,3 +5,4 @@ public [[IEnumerable&lt;SteamFriend&gt;|https://msdn.microsoft.com/en-us/library
 ### Summary
 Returns only friends
 
+

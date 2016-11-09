@@ -5,3 +5,4 @@ public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[IsPla
 ### Summary
 Returns true if this friend is online and playing this game
 
+

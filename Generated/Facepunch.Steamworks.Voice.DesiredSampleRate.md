@@ -5,3 +5,4 @@ public [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Desir
 ### Summary
 If set we will capture the audio at this rate. If unset (set to 0) will capture at OptimalSampleRate
 
+

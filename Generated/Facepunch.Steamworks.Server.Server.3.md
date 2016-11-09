@@ -6,3 +6,4 @@ public **[[Server|Facepunch.Steamworks.Server.Server.3]]**( [[uint|https://msdn.
 Initialize a server - query port will use the same as GamePort (MASTERSERVERUPDATERPORT_USEGAMESOCKETSHARE)
 This means you'll need to detect and manually process and reply to server queries.
 
+

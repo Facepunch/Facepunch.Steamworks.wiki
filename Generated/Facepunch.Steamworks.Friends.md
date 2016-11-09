@@ -3,12 +3,14 @@
 ### Summary
 Handles most interactions with people in Steam, not just friends as the name would suggest.
 
+
 ### Example
 ```
 foreach ( var friend in client.Friends.AllFriends )
 {
-Console.WriteLine( $"{friend.Id}: {friend.Name}" );
+    Console.WriteLine( $"{friend.Id}: {friend.Name}" );
 }
+
 ```
 
 

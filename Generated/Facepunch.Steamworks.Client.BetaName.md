@@ -5,3 +5,4 @@ public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Bet
 ### Summary
 Current Beta name, if we're using a beta branch.
 
+

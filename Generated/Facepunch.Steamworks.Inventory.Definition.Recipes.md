@@ -5,3 +5,4 @@ public [[Recipe[]|Facepunch.Steamworks.Inventory.Recipe]] **[[Recipes|Facepunch.
 ### Summary
 A list of recepies for creating this item. Can be null if none.
 
+

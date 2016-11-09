@@ -5,3 +5,4 @@ public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[HasRu
 ### Summary
 Returns true if this server has rules
 
+

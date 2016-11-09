@@ -5,3 +5,4 @@ public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Ser
 ### Summary
 Gets or sets the current ServerName
 
+

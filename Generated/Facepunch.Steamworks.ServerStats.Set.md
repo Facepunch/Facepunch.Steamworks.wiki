@@ -6,3 +6,4 @@ public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Set|F
 Set the named stat for this user. Setting stats should follow the rules
 you defined in Steamworks.
 
+

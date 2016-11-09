@@ -5,3 +5,4 @@ public [[Definition|Facepunch.Steamworks.Inventory.Definition]] **[[Result|Facep
 ### Summary
 The item that this will create.
 
+

@@ -5,3 +5,4 @@ public [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Optim
 ### Summary
 Returns the optimal sample rate for voice - according to Steam
 
+
