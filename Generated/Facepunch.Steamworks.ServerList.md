@@ -11,7 +11,7 @@ No documentation available
 ### Methods
 * **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[AddToFavourite|Facepunch.Steamworks.ServerList.AddToFavourite]]( **[[Server|Facepunch.Steamworks.ServerList+Server]]** server )
 * **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[AddToHistory|Facepunch.Steamworks.ServerList.AddToHistory]]( **[[Server|Facepunch.Steamworks.ServerList+Server]]** server )
-* **[[Request|Facepunch.Steamworks.ServerList+Request]]** [[Custom|Facepunch.Steamworks.ServerList.Custom]]( **[[IEnumerable\<string\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** serverList )
+* **[[Request|Facepunch.Steamworks.ServerList+Request]]** [[Custom|Facepunch.Steamworks.ServerList.Custom]]( **[[IEnumerable&lt;string&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** serverList )
 * **[[Request|Facepunch.Steamworks.ServerList+Request]]** [[Favourites|Facepunch.Steamworks.ServerList.Favourites]](  )
 * **[[Request|Facepunch.Steamworks.ServerList+Request]]** [[History|Facepunch.Steamworks.ServerList.History]](  )
 * **[[Request|Facepunch.Steamworks.ServerList+Request]]** [[Internet|Facepunch.Steamworks.ServerList.Internet]]( **[[Filter|Facepunch.Steamworks.ServerList+Filter]]** filter )

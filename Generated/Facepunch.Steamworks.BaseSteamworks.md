@@ -11,7 +11,7 @@ Implements shared functionality between Steamworks.Client and Steamworks.Server
 ### Methods
 * **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[Dispose|Facepunch.Steamworks.BaseSteamworks.Dispose]](  )
 * **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[Update|Facepunch.Steamworks.BaseSteamworks.Update]](  )
-* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[UpdateWhile|Facepunch.Steamworks.BaseSteamworks.UpdateWhile]]( **[[Func\<bool\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** func )
+* **[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[UpdateWhile|Facepunch.Steamworks.BaseSteamworks.UpdateWhile]]( **[[Func&lt;bool&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** func )
 
 ### Properties
 * **[[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[AppId|Facepunch.Steamworks.BaseSteamworks.AppId]]

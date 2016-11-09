@@ -17,7 +17,7 @@ No documentation available
 * **[[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[WantsRecording|Facepunch.Steamworks.Voice.WantsRecording]]
 
 ### Fields
-* **[[Action\<IntPtr, int\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnCompressedData|Facepunch.Steamworks.Voice.OnCompressedData]]
-* **[[Action\<IntPtr, int\>|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnUncompressedData|Facepunch.Steamworks.Voice.OnUncompressedData]]
+* **[[Action&lt;IntPtr, int&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnCompressedData|Facepunch.Steamworks.Voice.OnCompressedData]]
+* **[[Action&lt;IntPtr, int&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[OnUncompressedData|Facepunch.Steamworks.Voice.OnUncompressedData]]
 * **[[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[IsRecording|Facepunch.Steamworks.Voice.IsRecording]]
 * **[[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[DesiredSampleRate|Facepunch.Steamworks.Voice.DesiredSampleRate]]
