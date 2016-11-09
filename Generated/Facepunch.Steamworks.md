@@ -13,6 +13,7 @@
 * [[SteamFriend|Facepunch.Steamworks.SteamFriend]]
 * [[Friends|Facepunch.Steamworks.Friends]]
 * [[Image|Facepunch.Steamworks.Image]]
+* [[Color|Facepunch.Steamworks.Color]]
 * [[Screenshots|Facepunch.Steamworks.Screenshots]]
 * [[Stats|Facepunch.Steamworks.Stats]]
 * [[Voice|Facepunch.Steamworks.Voice]]
