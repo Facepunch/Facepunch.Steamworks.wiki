@@ -2,8 +2,7 @@
 
 ### Summary
 ```
-Initialize this class for Game Servers.
-Game servers offer a limited amount of Steam functionality - and don't require the Steam client.
+No documentation available
 ```
 
 ### Constructors

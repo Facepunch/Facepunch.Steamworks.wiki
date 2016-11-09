@@ -3,4 +3,4 @@
 [[Recipe[]|Facepunch.Steamworks.Inventory.Recipe]] **[[Recipes|Facepunch.Steamworks.Inventory.Definition.Recipes]]**
 
 ## Summary
-No documentation available
+A list of recepies for creating this item. Can be null if none.

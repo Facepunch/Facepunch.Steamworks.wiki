@@ -3,4 +3,4 @@
 [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Finished|Facepunch.Steamworks.ServerList.Request.Finished]]**
 
 ## Summary
-No documentation available
+True when we have finished

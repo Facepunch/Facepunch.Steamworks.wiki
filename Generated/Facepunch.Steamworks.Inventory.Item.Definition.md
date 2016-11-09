@@ -3,4 +3,4 @@
 [[Definition|Facepunch.Steamworks.Inventory.Definition]] **[[Definition|Facepunch.Steamworks.Inventory.Item.Definition]]**
 
 ## Summary
-No documentation available
+Careful, this might not be available. Especially on a game server.

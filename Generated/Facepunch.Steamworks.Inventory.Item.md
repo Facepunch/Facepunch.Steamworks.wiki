@@ -2,7 +2,7 @@
 
 ### Summary
 ```
-No documentation available
+An item in your inventory.
 ```
 
 ### Constructors
