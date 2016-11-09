@@ -1,6 +1,0 @@
-# Item.1
-## Constructor
-**[[Item|Facepunch.Steamworks.Item.Item.1]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] Id, [[Workshop|Facepunch.Steamworks.Workshop]] workshop )
-
-## Summary
-No documentation available

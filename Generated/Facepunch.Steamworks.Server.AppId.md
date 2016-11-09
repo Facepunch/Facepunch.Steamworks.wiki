@@ -3,4 +3,4 @@
 [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[AppId|Facepunch.Steamworks.Server.AppId]]**
 
 ## Summary
-No documentation available
+Current running program's AppId
