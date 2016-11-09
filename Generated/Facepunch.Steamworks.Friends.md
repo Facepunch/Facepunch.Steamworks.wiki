@@ -15,5 +15,3 @@ No documentation available
 * **IEnumerable\<SteamFriend\>** [[All|Facepunch.Steamworks.Friends.All]]
 * **IEnumerable\<SteamFriend\>** [[AllBlocked|Facepunch.Steamworks.Friends.AllBlocked]]
 * **IEnumerable\<SteamFriend\>** [[AllFriends|Facepunch.Steamworks.Friends.AllFriends]]
-
-### Fields

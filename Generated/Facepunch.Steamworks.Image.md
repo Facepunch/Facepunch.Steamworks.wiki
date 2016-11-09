@@ -18,5 +18,3 @@ No documentation available
 * **bool** [[IsError|Facepunch.Steamworks.Image.IsError]]
 * **bool** [[IsLoaded|Facepunch.Steamworks.Image.IsLoaded]]
 * **int** [[Width|Facepunch.Steamworks.Image.Width]]
-
-### Fields

@@ -10,5 +10,3 @@ No documentation available
 
 ### Properties
 * **bool** [[UseThisCall|Facepunch.Steamworks.Config.UseThisCall]]
-
-### Fields

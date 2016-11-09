@@ -15,8 +15,6 @@ No documentation available
 * **float** [[PriceCategoryToFloat|Facepunch.Steamworks.Inventory.PriceCategoryToFloat]]( **string** price )
 * **void** [[Refresh|Facepunch.Steamworks.Inventory.Refresh]](  )
 
-### Properties
-
 ### Fields
 * **Action** [[OnUpdate|Facepunch.Steamworks.Inventory.OnUpdate]]
 * **Item[]** [[Items|Facepunch.Steamworks.Inventory.Items]]

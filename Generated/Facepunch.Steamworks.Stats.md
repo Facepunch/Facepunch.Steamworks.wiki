@@ -12,7 +12,3 @@ No documentation available
 * **int** [[GetInt|Facepunch.Steamworks.Stats.GetInt]]( **string** name )
 * **void** [[UpdateGlobalStats|Facepunch.Steamworks.Stats.UpdateGlobalStats]]( **int** days )
 * **void** [[UpdateStats|Facepunch.Steamworks.Stats.UpdateStats]](  )
-
-### Properties
-
-### Fields

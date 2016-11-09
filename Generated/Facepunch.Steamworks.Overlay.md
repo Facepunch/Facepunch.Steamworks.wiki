@@ -20,7 +20,3 @@ No documentation available
 * **void** [[OpenUrl|Facepunch.Steamworks.Overlay.OpenUrl]]( **string** url )
 * **void** [[OpenUserPage|Facepunch.Steamworks.Overlay.OpenUserPage]]( **string** name, **ulong** steamid )
 * **void** [[RemoveFriend|Facepunch.Steamworks.Overlay.RemoveFriend]]( **ulong** steamid )
-
-### Properties
-
-### Fields

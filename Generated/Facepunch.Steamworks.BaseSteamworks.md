@@ -19,5 +19,3 @@ Implements shared functionality between Steamworks.Client and Steamworks.Server
 * **bool** [[IsValid|Facepunch.Steamworks.BaseSteamworks.IsValid]]
 * **Networking** [[Networking|Facepunch.Steamworks.BaseSteamworks.Networking]]
 * **Workshop** [[Workshop|Facepunch.Steamworks.BaseSteamworks.Workshop]]
-
-### Fields

@@ -18,7 +18,3 @@ No documentation available
 * **bool** [[IsFavourite|Facepunch.Steamworks.ServerList.IsFavourite]]( **Server** server )
 * **void** [[RemoveFromFavourite|Facepunch.Steamworks.ServerList.RemoveFromFavourite]]( **Server** server )
 * **void** [[RemoveFromHistory|Facepunch.Steamworks.ServerList.RemoveFromHistory]]( **Server** server )
-
-### Properties
-
-### Fields

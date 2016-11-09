@@ -29,5 +29,3 @@ No documentation available
 * **string** [[Username|Facepunch.Steamworks.Client.Username]]
 * **Voice** [[Voice|Facepunch.Steamworks.Client.Voice]]
 * **Workshop** [[Workshop|Facepunch.Steamworks.Client.Workshop]]
-
-### Fields

@@ -38,5 +38,3 @@ Game servers offer a limited amount of Steam functionality - and don't require t
 * **string** [[ServerName|Facepunch.Steamworks.Server.ServerName]]
 * **ServerStats** [[Stats|Facepunch.Steamworks.Server.Stats]]
 * **Workshop** [[Workshop|Facepunch.Steamworks.Server.Workshop]]
-
-### Fields
