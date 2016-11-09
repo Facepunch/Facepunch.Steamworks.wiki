@@ -2,5 +2,6 @@
 ## Property
 public [[Recipe[]|Facepunch.Steamworks.Inventory.Recipe]] **[[IngredientFor|Facepunch.Steamworks.Inventory.Definition.IngredientFor]]** { get; set; }
 
-## Summary
+### Summary
 A list of recepies we're included in
+

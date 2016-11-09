@@ -3,6 +3,7 @@
 ### Summary
 An item in your inventory.
 
+
 ### Constructors
 * public **[[Item|Facepunch.Steamworks.Inventory.Item.Item.1]]**(  );
 

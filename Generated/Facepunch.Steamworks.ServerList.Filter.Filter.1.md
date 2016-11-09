@@ -2,5 +2,3 @@
 ## Constructor
 public **[[Filter|Facepunch.Steamworks.ServerList.Filter.Filter.1]]**(  );
 
-## Summary
-No documentation available
