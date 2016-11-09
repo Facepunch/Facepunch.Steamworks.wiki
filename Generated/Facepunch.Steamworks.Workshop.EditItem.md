@@ -1,6 +1,6 @@
 # EditItem
 ## Method
-[[Editor|Facepunch.Steamworks.Workshop+Editor]] **[[EditItem|Facepunch.Steamworks.Workshop.EditItem]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] itemId )
+[[Editor|Facepunch.Steamworks.Workshop.Editor]] **[[EditItem|Facepunch.Steamworks.Workshop.EditItem]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] itemId )
 
 ## Summary
 Returns a class representing this ItemId. We don't query

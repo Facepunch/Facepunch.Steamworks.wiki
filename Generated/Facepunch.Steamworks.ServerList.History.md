@@ -1,6 +1,6 @@
 # History
 ## Method
-[[Request|Facepunch.Steamworks.ServerList+Request]] **[[History|Facepunch.Steamworks.ServerList.History]]**(  )
+[[Request|Facepunch.Steamworks.ServerList.Request]] **[[History|Facepunch.Steamworks.ServerList.History]]**(  )
 
 ## Summary
 History filters don't seem to work, so we don't bother.
