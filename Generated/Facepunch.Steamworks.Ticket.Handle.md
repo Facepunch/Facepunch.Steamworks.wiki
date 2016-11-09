@@ -1,0 +1,6 @@
+# Handle
+## Property
+[[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Handle|Facepunch.Steamworks.Ticket.Handle]]**
+
+## Summary
+No documentation available
