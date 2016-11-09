@@ -1,10 +1,8 @@
 # ServerStats
 
 ### Summary
-```
 Allows getting and setting stats on users from the gameserver. These stats
 should have been set up on the Steamworks website for your app.
-```
 
 ### Methods
 * [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Commit|Facepunch.Steamworks.ServerStats.Commit]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] steamid, [[Action&lt;bool&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] Callback )

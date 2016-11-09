@@ -1,9 +1,5 @@
 # Editor
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Editor|Facepunch.Steamworks.Workshop.Editor.Editor.1]]**(  )

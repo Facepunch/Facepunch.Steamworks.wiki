@@ -1,9 +1,5 @@
 # Overlay
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Overlay|Facepunch.Steamworks.Overlay.Overlay.1]]**(  )

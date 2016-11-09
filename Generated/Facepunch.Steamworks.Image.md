@@ -1,9 +1,5 @@
 # Image
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Image|Facepunch.Steamworks.Image.Image.1]]**(  )

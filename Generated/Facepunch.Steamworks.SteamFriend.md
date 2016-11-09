@@ -1,9 +1,5 @@
 # SteamFriend
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[SteamFriend|Facepunch.Steamworks.SteamFriend.SteamFriend.1]]**(  )

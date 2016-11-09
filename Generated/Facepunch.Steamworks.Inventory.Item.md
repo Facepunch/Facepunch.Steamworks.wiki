@@ -1,9 +1,7 @@
 # Item
 
 ### Summary
-```
 An item in your inventory.
-```
 
 ### Constructors
 * **[[Item|Facepunch.Steamworks.Inventory.Item.Item.1]]**(  )

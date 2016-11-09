@@ -1,9 +1,5 @@
 # Ticket
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Ticket|Facepunch.Steamworks.Auth.Ticket.Ticket.1]]**(  )

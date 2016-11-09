@@ -1,9 +1,5 @@
 # ServerList
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[ServerList|Facepunch.Steamworks.ServerList.ServerList.1]]**(  )

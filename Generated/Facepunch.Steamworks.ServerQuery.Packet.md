@@ -1,9 +1,7 @@
 # Packet
 
 ### Summary
-```
 A server query packet.
-```
 
 ### Properties
 * [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Address|Facepunch.Steamworks.ServerQuery.Packet.Address]]**

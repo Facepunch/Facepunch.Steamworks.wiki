@@ -1,9 +1,5 @@
 # Filter
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Filter|Facepunch.Steamworks.ServerList.Filter.Filter.1]]**(  )

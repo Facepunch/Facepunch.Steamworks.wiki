@@ -1,9 +1,5 @@
 # Friends
 
-### Summary
-```
-No documentation available
-```
 
 ### Methods
 * [[SteamFriend|Facepunch.Steamworks.SteamFriend]] **[[Get|Facepunch.Steamworks.Friends.Get]]**( [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] steamid )

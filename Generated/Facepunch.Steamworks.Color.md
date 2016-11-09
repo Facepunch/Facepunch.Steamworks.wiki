@@ -1,9 +1,5 @@
 # Color
 
-### Summary
-```
-No documentation available
-```
 
 ### Fields
 * [[Byte|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[r|Facepunch.Steamworks.Color.r]]**

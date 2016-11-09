@@ -1,9 +1,5 @@
 # Query
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Query|Facepunch.Steamworks.Workshop.Query.Query.1]]**(  )

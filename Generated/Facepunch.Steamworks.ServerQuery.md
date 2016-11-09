@@ -1,9 +1,7 @@
 # ServerQuery
 
 ### Summary
-```
 If you're manually processing the server queries, you should use this class.
-```
 
 ### Methods
 * [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[GetOutgoingPacket|Facepunch.Steamworks.ServerQuery.GetOutgoingPacket]]**( [[Packet&|Facepunch.Steamworks.ServerQuery.Packet]] packet )

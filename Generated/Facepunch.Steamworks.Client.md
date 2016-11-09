@@ -1,9 +1,5 @@
 # Client
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Client|Facepunch.Steamworks.Client.Client.1]]**( [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] appId )

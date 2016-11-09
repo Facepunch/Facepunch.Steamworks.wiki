@@ -1,9 +1,5 @@
 # Auth
 
-### Summary
-```
-No documentation available
-```
 
 ### Constructors
 * **[[Auth|Facepunch.Steamworks.Auth.Auth.1]]**(  )
