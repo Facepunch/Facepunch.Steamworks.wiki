@@ -1,6 +1,6 @@
 # Inventory
 ## Property
-**[[Inventory|Facepunch.Steamworks.Inventory]]** [[Inventory|Facepunch.Steamworks.BaseSteamworks.Inventory]]
+[[Inventory|Facepunch.Steamworks.Inventory]] **[[Inventory|Facepunch.Steamworks.BaseSteamworks.Inventory]]**
 
 ## Summary
 No documentation available

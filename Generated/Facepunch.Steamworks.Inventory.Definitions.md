@@ -1,6 +1,6 @@
 # Definitions
 ## Property
-**[[Definition[]|Facepunch.Steamworks.Inventory+Definition[]]]** [[Definitions|Facepunch.Steamworks.Inventory.Definitions]]
+[[Definition[]|Facepunch.Steamworks.Inventory+Definition[]]] **[[Definitions|Facepunch.Steamworks.Inventory.Definitions]]**
 
 ## Summary
 A list of items defined for this app.

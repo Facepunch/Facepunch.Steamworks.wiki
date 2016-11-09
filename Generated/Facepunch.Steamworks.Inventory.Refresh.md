@@ -1,6 +1,6 @@
 # Refresh
 ## Method
-**[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]]** [[Refresh|Facepunch.Steamworks.Inventory.Refresh]](  )
+[[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Refresh|Facepunch.Steamworks.Inventory.Refresh]]**(  )
 
 ## Summary
 Call this to retrieve the items.
