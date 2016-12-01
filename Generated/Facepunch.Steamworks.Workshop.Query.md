@@ -26,3 +26,6 @@
 * public [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[UploaderAppId|Facepunch.Steamworks.Workshop.Query.UploaderAppId]]** { get; set; }
 * public [[Nullable&lt;ulong&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[UserId|Facepunch.Steamworks.Workshop.Query.UserId]]** { get; set; }
 * public [[UserQueryType|Facepunch.Steamworks.Workshop.UserQueryType]] **[[UserQueryType|Facepunch.Steamworks.Workshop.Query.UserQueryType]]** { get; set; }
+
+### Fields
+* public [[Action&lt;Query&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[OnResult|Facepunch.Steamworks.Workshop.Query.OnResult]]**;

@@ -5,7 +5,11 @@
 * public **[[Server|Facepunch.Steamworks.ServerList.Server.Server.1]]**(  );
 
 ### Methods
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[AddToFavourites|Facepunch.Steamworks.ServerList.Server.AddToFavourites]]**(  );
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[AddToHistory|Facepunch.Steamworks.ServerList.Server.AddToHistory]]**(  );
 * public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[FetchRules|Facepunch.Steamworks.ServerList.Server.FetchRules]]**(  );
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RemoveFromFavourites|Facepunch.Steamworks.ServerList.Server.RemoveFromFavourites]]**(  );
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RemoveFromHistory|Facepunch.Steamworks.ServerList.Server.RemoveFromHistory]]**(  );
 
 ### Properties
 * public [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Address|Facepunch.Steamworks.ServerList.Server.Address]]** { get; set; }
@@ -15,6 +19,7 @@
 * public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[ConnectionAddress|Facepunch.Steamworks.ServerList.Server.ConnectionAddress]]** { get; set; }
 * public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[ConnectionPort|Facepunch.Steamworks.ServerList.Server.ConnectionPort]]** { get; set; }
 * public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Description|Facepunch.Steamworks.ServerList.Server.Description]]** { get; set; }
+* public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Favourite|Facepunch.Steamworks.ServerList.Server.Favourite]]** { get; set; }
 * public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[GameDir|Facepunch.Steamworks.ServerList.Server.GameDir]]** { get; set; }
 * public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[HasRules|Facepunch.Steamworks.ServerList.Server.HasRules]]** { get; set; }
 * public [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[LastTimePlayed|Facepunch.Steamworks.ServerList.Server.LastTimePlayed]]** { get; set; }

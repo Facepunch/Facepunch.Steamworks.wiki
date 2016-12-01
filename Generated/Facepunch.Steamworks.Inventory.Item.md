@@ -5,8 +5,10 @@ An item in your inventory.
 
 
 
-### Constructors
-* public **[[Item|Facepunch.Steamworks.Inventory.Item.Item.1]]**(  );
+### Methods
+* public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Equals|Facepunch.Steamworks.Inventory.Item.Equals]]**( [[Item|Facepunch.Steamworks.Inventory.Item]] other );
+* public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Equals|Facepunch.Steamworks.Inventory.Item.Equals]]**( [[object|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] obj );
+* public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[GetHashCode|Facepunch.Steamworks.Inventory.Item.GetHashCode]]**(  );
 
 ### Fields
 * public [[ulong|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Id|Facepunch.Steamworks.Inventory.Item.Id]]**;

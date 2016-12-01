@@ -1,9 +1,9 @@
 # History
 ## Method
-public [[Request|Facepunch.Steamworks.ServerList.Request]] **[[History|Facepunch.Steamworks.ServerList.History]]**(  );
+public [[Request|Facepunch.Steamworks.ServerList.Request]] **[[History|Facepunch.Steamworks.ServerList.History]]**( [[Filter|Facepunch.Steamworks.ServerList.Filter]] filter );
 
 ### Summary
-History filters don't seem to work, so we don't bother.
-You should apply them post process'dly
+Request a list of servers we've been on. History isn't applied automatically
+You need to call server.AddtoHistoryList() when you join a server etc.
 
 
