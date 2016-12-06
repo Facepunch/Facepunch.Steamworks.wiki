@@ -1,3 +1,4 @@
 # Facepunch.Steamworks
 
-You can find the [[API Documentation here|Facepunch.Steamworks]].
+* [[Frequently Asked Questions|Frequently-Asked-Questions]]
+* [[API Documentation|Facepunch.Steamworks]]
