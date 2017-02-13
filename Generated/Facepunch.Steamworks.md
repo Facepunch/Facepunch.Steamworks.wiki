@@ -3,6 +3,7 @@
 
 ## Facepunch.Steamworks
 * [[BaseSteamworks|Facepunch.Steamworks.BaseSteamworks]]
+* [[Leaderboard|Facepunch.Steamworks.Leaderboard]]
 * [[Inventory|Facepunch.Steamworks.Inventory]]
 * [[Networking|Facepunch.Steamworks.Networking]]
 * [[Client|Facepunch.Steamworks.Client]]
