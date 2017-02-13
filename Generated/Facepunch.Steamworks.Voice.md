@@ -5,6 +5,7 @@
 * public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Decompress|Facepunch.Steamworks.Voice.Decompress]]**( [[byte[]|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] input, [[MemoryStream|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] output, [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] samepleRate );
 * public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Decompress|Facepunch.Steamworks.Voice.Decompress]]**( [[IntPtr|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] input, [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] inputoffset, [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] inputsize, [[MemoryStream|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] output, [[uint|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] samepleRate );
 * public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Dispose|Facepunch.Steamworks.Voice.Dispose]]**(  );
+* public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Update|Facepunch.Steamworks.Voice.Update]]**(  );
 
 ### Properties
 * public [[DateTime|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[LastVoiceRecordTime|Facepunch.Steamworks.Voice.LastVoiceRecordTime]]** { get; set; }

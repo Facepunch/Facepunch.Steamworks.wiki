@@ -19,6 +19,7 @@
 * public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Page|Facepunch.Steamworks.Workshop.Query.Page]]** { get; set; }
 * public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[PerPage|Facepunch.Steamworks.Workshop.Query.PerPage]]** { get; set; }
 * public [[QueryType|Facepunch.Steamworks.Workshop.QueryType]] **[[QueryType|Facepunch.Steamworks.Workshop.Query.QueryType]]** { get; set; }
+* public [[int|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RankedByTrendDays|Facepunch.Steamworks.Workshop.Query.RankedByTrendDays]]** { get; set; }
 * public [[bool|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireAllTags|Facepunch.Steamworks.Workshop.Query.RequireAllTags]]** { get; set; }
 * public [[List&lt;string&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[RequireTags|Facepunch.Steamworks.Workshop.Query.RequireTags]]** { get; set; }
 * public [[string|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[SearchText|Facepunch.Steamworks.Workshop.Query.SearchText]]** { get; set; }
