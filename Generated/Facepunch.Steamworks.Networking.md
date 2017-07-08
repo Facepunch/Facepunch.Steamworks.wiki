@@ -8,6 +8,6 @@
 * public [[void|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[Update|Facepunch.Steamworks.Networking.Update]]**(  );
 
 ### Fields
-* public [[Action&lt;ulong, MemoryStream, int&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[OnP2PData|Facepunch.Steamworks.Networking.OnP2PData]]**;
+* public [[OnRecievedP2PData|Facepunch.Steamworks.Networking.OnRecievedP2PData]] **[[OnP2PData|Facepunch.Steamworks.Networking.OnP2PData]]**;
 * public [[Func&lt;ulong, bool&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[OnIncomingConnection|Facepunch.Steamworks.Networking.OnIncomingConnection]]**;
 * public [[Action&lt;ulong, SessionError&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[OnConnectionFailed|Facepunch.Steamworks.Networking.OnConnectionFailed]]**;

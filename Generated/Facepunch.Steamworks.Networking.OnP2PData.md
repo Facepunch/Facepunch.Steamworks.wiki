@@ -1,4 +1,4 @@
 # OnP2PData
 ## Property
-public [[Action&lt;ulong, MemoryStream, int&gt;|https://msdn.microsoft.com/en-us/library/ya5y69ds.aspx]] **[[OnP2PData|Facepunch.Steamworks.Networking.OnP2PData]]**;
+public [[OnRecievedP2PData|Facepunch.Steamworks.Networking.OnRecievedP2PData]] **[[OnP2PData|Facepunch.Steamworks.Networking.OnP2PData]]**;
 
