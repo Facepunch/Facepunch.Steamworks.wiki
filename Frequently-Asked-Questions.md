@@ -1,6 +1,6 @@
-## Can I init a Client and Server in the same app, like for listen servers?
+## Can I use Client and Server in the same app?
 
-Yes
+Yes that shouldn't be a problem.
 
 
 ## Do I need a steam_appid.txt file?
